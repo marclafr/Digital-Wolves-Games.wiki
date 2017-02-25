@@ -341,6 +341,23 @@ This unit has a minimum range of 5. I he is too close he can't attack.
 |:---------:|:------:|:-----:|:----:|:-----------:|:---:|
 | 80| 40 | 2 | 0.7| 6.5 | 10 |
 
+
+####Suicidal:
+
+This kind of units explode and disappear once they attacked.
+
+#####Petard:
+![ Petard Img]( https://s22.postimg.org/5yoswk2z5/Petard_Icon.jpg)
+
+This unit has increased damage against walls: +900.
+
+This unit has increased damage against buildings: +500.
+
+|Hit Points | Attack | Armor | Speed| Range|
+|:---------:|:------:|:-----:|:----:|:---:|
+| 50 | 40 | 1 | 0.8| 1 |
+
+
 [Return to Index](#Index)
 
 ###Resource management
