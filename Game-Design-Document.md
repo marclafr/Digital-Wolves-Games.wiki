@@ -1,0 +1,252 @@
+#Game Design Document
+
+##Index
+
+1. [Overview](#Overview)
+2. [Objectives](#Objectives)
+3. [History](#History)
+4. [Game Pilars](#Game Pilars)
+ 1.   [Buildings](#Buildings)
+ 2.   [Units](#Units)
+ 3.   [Resource management](#Resource management)
+ 4.   [Investigations](#Investigations)
+5. [Map](#Map)
+ 1.   [Minimap](#Minimap)
+6. [UI](#UI)
+7. [Gameplay fases](#Gameplay fases)
+8. [Controls](#Controls)
+
+
+##Overview
+
+##Objectives
+
+##History
+
+##Game Pilars
+
+###Buildings
+
+###Units
+
+####Infantry:
+#####Militia:
+![Militia Img](https://s21.postimg.org/g8xjlbm1j/Militia.jpg)
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 40 | 4 | 1 | 0.9| 2 | 1 |
+
+#####Man at Arms:
+![Man at Arms Img]( https://s21.postimg.org/l6b46fo0n/Man_At_Arms_Icon.jpg)
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 45 | 6 | 1 | 0.9| 2 | 1 |
+
+#####Long Swordman:
+![Long Swordman Img]( https://s21.postimg.org/4u12gp9p3/Longswords_Man_Icon.jpg)
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 60 | 9 | 1 | 0.9| 2 | 1 |
+
+#####Two-Handed Swordman:
+![Two-Handed Swordman Img]( https://s21.postimg.org/6i07vcnkn/2_Handedswordsman_Icon.jpg)
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 60 | 12 | 1 | 0.9| 2 | 1 |
+
+#####Champion:
+![Champion Img]( https://s21.postimg.org/q14t4pmc7/Champion_Icon.jpg)
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 70 | 13 | 2 | 0.9| 2 | 1 |
+
+#####Spearman:
+![Spearman Img]( https://s21.postimg.org/z3xvphbh3/Spearman_Icon.jpg)
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 45 | 3 | 0 | 0.96| 3 | 1 |
+
+#####Pikeman:
+![Pikeman Img]( https://s21.postimg.org/bobd6e2c7/Pikeman_Icon.jpg)
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 55 | 4 | 1 | 0.96| 3 | 1 |
+
+
+#####Halberdier:
+![Halberdier Img]( https://s21.postimg.org/uoav6h9p3/Halberdier_Icon.jpg)
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 60 | 6 | 1 | 0.96| 3 | 1 |
+
+
+***
+
+####Cavalry:
+#####Scout Cavalry:
+![ Scout Cavalry Img]( https://s2.postimg.org/evzx09hw9/Scout_Cavalry_Icon.jpg)
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 45 | 3 | 2 | 1.5| 2 | 1 |
+
+#####Light Cavalry:
+![ Light Cavalry Img]( https://s2.postimg.org/jgh1i2va1/Light_Cavalry_Icon.jpg)
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 60 | 7 | 2 | 1.5| 2 | 1 |
+
+#####Hussar:
+![ Hussar Img]( https://s2.postimg.org/w5bc1r1eh/Hussar_Icon.jpg)
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 75 | 7 | 2 | 1.5| 1.93 | 1 |
+
+#####Knight:
+![ Knight Img]( https://s2.postimg.org/x8vgdpm1l/Knight_Icon.jpg)
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 100 | 11 | 2 | 1.35| 1.83 | 1 |
+
+#####Cavalier:
+![ Cavalier Img]( https://s2.postimg.org/5t6dw4btl/Cavalier_Icon.jpg)
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 120 | 12 | 3 | 1.35| 1.83 | 1 |
+
+#####Paladin:
+![ Paladin Img]( https://s2.postimg.org/hd6maevh5/Paladin_Icon.jpg)
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 160 | 14 | 4 | 1.35| 1.93 | 1 |
+
+#####Camel:
+![ Camel Img]( https://s2.postimg.org/tvn7qzsgp/Camel_Icon.jpg)
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 100 | 10 | 1 | 1.45| 2 | 1 |
+
+#####Heavy Camel:
+![ Heavy Camel Img]( https://s2.postimg.org/nlry3zt21/Heavy_Camel_Icon.jpg)
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 120 | 12 | 1 | 1.45| 2 | 1 |
+
+#####Battle Elephant:
+![ Battle Elephant Img]( https://s2.postimg.org/xdz7ndtcp/Battleelephanticon.png)
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 250 | 20 | 4 | 0.85| 2 | 1 |
+
+
+#####Elite Battle Elephant:
+![ Elite Battle Elephant Img]( https://s2.postimg.org/rtmqcquhl/Elitebattleelephanticon.png)
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 300 | 24 | 5 | 0.85| 2 | 1 |
+
+
+***
+
+####Archers
+#####Archer:
+![ Archer Img]( https://s24.postimg.org/gbf80uoid/Archer_Icon.jpg)
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 30 | 5 | 0 | 0.96| 2 | 4 |
+
+#####Crossbowman:
+![ Crossbowman Img]( https://s24.postimg.org/ht0ocet91/Crossbowman_Icon.jpg)
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 35 | 6 | 0 | 0.96| 2 | 5 |
+
+#####Arbalest:
+![ Arbalest Img]( https://s24.postimg.org/e5gbslvo5/Arbalest_Icon.jpg)
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 40 | 7 | 1 | 0.96| 2 | 5 |
+
+#####Skirmisher:
+![ Skirmisher Img]( https://s24.postimg.org/5jhnlr91x/Skirmisher_Icon.jpg)
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 30 | 4 | 2 | 0.96| 3 | 4 |
+
+#####Elite Skirmisher:
+![ Elite Skirmisher Img]( https://s24.postimg.org/tw5zzz4b9/Elite_Skirmisher_Icon.jpg)
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 35 | 5 | 3 | 0.96| 2 | 5 |
+
+#####Cavalry Archer:
+![ Cavalry Archer Img]( https://s24.postimg.org/bqt1lx4t1/Cavalry_Archer_Icon.jpg)
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 50 | 6 | 1 | 1.4| 2 | 4 |
+
+#####Heavy Cavalry Archer:
+![ Heavy Cavalry Archer Img]( https://s24.postimg.org/mvi0772j9/Heavy_Cav_Archer_Icon.jpg)
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 60 | 8 | 2 | 1.4| 2 | 4 |
+
+#####Hand Cannoneer:
+![ Hand Cannoneer Img]( https://s24.postimg.org/o99n2i1sl/Hand_Cannoneer_Icon.jpg)
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 35 | 17 | 1 | 0.96| 3.5 | 7 |
+
+
+***
+
+####Siege Weapons:
+#####Battlering Ram:
+![ Battlering Ram Img]( https://s24.postimg.org/o99n21sl/Hand_Cannoneer_Ion.jpg)
+
+This unit has increased damage against buildings: +125.
+This unit has increased armor against arrows: +180.
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 175 | 2 | -5 | 0.5| 5 | 1 |
+
+
+###Resource management
+
+###Investigations
+
+##Map
+
+###Minimap
+
+##UI
+
+##Gameplay phases
+
+##Controls
