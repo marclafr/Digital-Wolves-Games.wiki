@@ -247,6 +247,100 @@ This unit has increased armor against arrows: +180.
 |:---------:|:------:|:-----:|:----:|:-----------:|:---:|
 | 175 | 2 | -5 | 0.5| 5 | 1 |
 
+#####Capped Ram:
+![ Capped Ram Img]( https://s24.postimg.org/o99n21sl/Hand_Cannoneer_Ion.jpg)
+
+This unit has increased damage against buildings: +150.
+
+This unit has increased armor against arrows: +190.
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 200| 3 | -5 | 0.5| 5 | 1 |
+
+#####Siege Ram:
+![ Siege Ram Img]( https://s24.postimg.org/o99n21sl/Hand_Cannoneer_Ion.jpg)
+
+This unit has increased damage against buildings: +200.
+
+This unit has increased armor against arrows: +195.
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 270| 4 | -5 | 0.6| 5 | 1 |
+
+#####Mangonel:
+![ Mangonel Img]( https://s24.postimg.org/o99n21sl/Hand_Cannoneer_Ion.jpg)
+
+This unit has increased damage against buildings: +35.
+
+This unit has increased armor against arrows: +10.
+
+This unit has a minimum range of 3. I he is too close he can't attack.
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 50| 40 | 0 | 0.6| 6 | 7 |
+
+#####Onager:
+![ Onager Img]( https://s24.postimg.org/o99n21sl/Hand_Cannoneer_Ion.jpg)
+
+This unit has increased damage against buildings: +45.
+
+This unit has increased armor against arrows: +10.
+
+This unit has a minimum range of 3. I he is too close he can't attack.
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 60| 50 | 0 | 0.6| 6 | 8 |
+
+#####Siege Onager:
+![ Siege Onager Img]( https://s24.postimg.org/o99n21sl/Hand_Cannoneer_Ion.jpg)
+
+This unit has increased damage against buildings: +60.
+
+This unit has increased armor against arrows: +12.
+
+This unit has a minimum range of 3. I he is too close he can't attack.
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 70| 75 | 0 | 0.6| 6 | 8 |
+
+#####Scorpion:
+![ Scorpion Img]( https://s24.postimg.org/o99n21sl/Hand_Cannoneer_Ion.jpg)
+
+This unit has increased armor against arrows: +5.
+
+This unit has a minimum range of 2. I he is too close he can't attack.
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 40| 15 | 0 | 0.65| 3.6 | 7 |
+
+#####Heavy Scorpion:
+![ Heavy Scorpion Img]( https://s24.postimg.org/o99n21sl/Hand_Cannoneer_Ion.jpg)
+
+This unit has increased armor against arrows: +7.
+
+This unit has a minimum range of 2. I he is too close he can't attack.
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 50| 20 | 0 | 0.65| 3.6 | 7 |
+
+#####Bombard Cannon:
+![ Bombard Cannon Img]( https://s24.postimg.org/o99n21sl/Hand_Cannoneer_Ion.jpg)
+
+This unit has increased damage against buildings: +200.
+
+This unit has a minimum range of 5. I he is too close he can't attack.
+
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
+| 80| 40 | 2 | 0.7| 6.5 | 10 |
+
 [Return to Index](#Index)
 
 ###Resource management
