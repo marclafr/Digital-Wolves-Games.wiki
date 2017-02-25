@@ -19,13 +19,23 @@
 
 ##Overview
 
+[Return to Index](#Index)
+
 ##Objectives
+
+[Return to Index](#Index)
 
 ##History
 
+[Return to Index](#Index)
+
 ##Game Pilars
 
+[Return to Index](#Index)
+
 ###Buildings
+
+[Return to Index](#Index)
 
 ###Units
 
@@ -230,23 +240,39 @@
 ![ Battlering Ram Img]( https://s24.postimg.org/o99n21sl/Hand_Cannoneer_Ion.jpg)
 
 This unit has increased damage against buildings: +125.
+
 This unit has increased armor against arrows: +180.
 
 |Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
 |:---------:|:------:|:-----:|:----:|:-----------:|:---:|
 | 175 | 2 | -5 | 0.5| 5 | 1 |
 
+[Return to Index](#Index)
 
 ###Resource management
 
+[Return to Index](#Index)
+
 ###Investigations
+
+[Return to Index](#Index)
 
 ##Map
 
+[Return to Index](#Index)
+
 ###Minimap
+
+[Return to Index](#Index)
 
 ##UI
 
+[Return to Index](#Index)
+
 ##Gameplay phases
 
+[Return to Index](#Index)
+
 ##Controls
+
+[Return to Index](#Index)
