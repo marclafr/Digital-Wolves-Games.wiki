@@ -2,10 +2,10 @@
 
 ##Index
 
-1. [Overview](#Overview)
-2. [Objectives](#Objectives)
-3. [History](#History)
-4. [Game Pilars](#Game Pilars)
+1. [Overview](#overview)
+2. [Objectives](#objectives)
+3. [History](#history)
+4. [Game Pilars](#game pilars)
  1.   [Buildings](#Buildings)
  2.   [Units](#Units)
  3.   [Resource management](#Resource management)
