@@ -13,7 +13,7 @@
 5. [Map](#map)
  1.   [Minimap](#minimap)
 6. [UI](#ui)
-7. [Gameplay fases](#gameplay-fases)
+7. [Gameplay phases](#gameplay-phases)
 8. [Controls](#controls)
 
 
