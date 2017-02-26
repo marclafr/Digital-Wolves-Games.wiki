@@ -5,7 +5,7 @@
 1. [Overview](#overview)
 2. [Objectives](#objectives)
 3. [History](#history)
-4. [Game Pilars](#game pilars)
+4. [Game Pilars](#gamepilars)
  1.   [Buildings](#Buildings)
  2.   [Units](#Units)
  3.   [Resource management](#Resource management)
