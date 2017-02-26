@@ -6,36 +6,36 @@
 2. [Objectives](#objectives)
 3. [History](#history)
 4. [Game Pilars](#game-pilars)
- 1.   [Buildings](#Buildings)
- 2.   [Units](#Units)
- 3.   [Resource management](#Resource management)
- 4.   [Investigations](#Investigations)
-5. [Map](#Map)
- 1.   [Minimap](#Minimap)
-6. [UI](#UI)
-7. [Gameplay fases](#Gameplay fases)
-8. [Controls](#Controls)
+ 1.   [Buildings](#buildings)
+ 2.   [Units](#units)
+ 3.   [Resource management](#resource-management)
+ 4.   [Investigations](#investigations)
+5. [Map](#map)
+ 1.   [Minimap](#minimap)
+6. [UI](#ui)
+7. [Gameplay fases](#gameplay-fases)
+8. [Controls](#controls)
 
 
 ##Overview
 
-[Return to Index](#Index)
+[Return to Index](#index)
 
 ##Objectives
 
-[Return to Index](#Index)
+[Return to Index](#index)
 
 ##History
 
-[Return to Index](#Index)
+[Return to Index](#index)
 
 ##Game Pilars
 
-[Return to Index](#Index)
+[Return to Index](#index)
 
 ###Buildings
 
-[Return to Index](#Index)
+[Return to Index](#index)
 
 ###Units
 
@@ -358,32 +358,32 @@ This unit has increased damage against buildings: +500.
 | 50 | 40 | 1 | 0.8| 1 |
 
 
-[Return to Index](#Index)
+[Return to Index](#index)
 
 ###Resource management
 
-[Return to Index](#Index)
+[Return to Index](#index)
 
 ###Investigations
 
-[Return to Index](#Index)
+[Return to Index](#index)
 
 ##Map
 
-[Return to Index](#Index)
+[Return to Index](#index)
 
 ###Minimap
 
-[Return to Index](#Index)
+[Return to Index](#index)
 
 ##UI
 
-[Return to Index](#Index)
+[Return to Index](#index)
 
 ##Gameplay phases
 
-[Return to Index](#Index)
+[Return to Index](#index)
 
 ##Controls
 
-[Return to Index](#Index)
+[Return to Index](#index)
