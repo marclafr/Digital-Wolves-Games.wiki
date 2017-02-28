@@ -102,6 +102,7 @@ Infantry units are unranged foot soldiers, who in general have comparatively low
 ***
 
 ####Cavalry:
+Generally speaking, cavalry units are mounted units with high speed, attack, HP, and armor. They have no range. In direct combat, they easily overpower archer, infantry, and siege units.
 #####Scout Cavalry:
 ![ Scout Cavalry Img]( https://s2.postimg.org/evzx09hw9/Scout_Cavalry_Icon.jpg)
 
@@ -177,6 +178,7 @@ Infantry units are unranged foot soldiers, who in general have comparatively low
 ***
 
 ####Archers
+While being being comparatively frail, all archer units possess a ranged attack, giving them an edge over unranged units. Most archers are foot soldiers, but there are also mounted variants. Cavalry Archers set themselves apart from foot archers by having an above average speed, making them able to hit-and-run enemy foot soldiers without casualties.
 #####Archer:
 ![ Archer Img]( https://s24.postimg.org/gbf80uoid/Archer_Icon.jpg)
 
@@ -237,6 +239,7 @@ Infantry units are unranged foot soldiers, who in general have comparatively low
 ***
 
 ####Siege Weapons:
+Siege Weapons are powerful machines that excel at taking enemy buildings down.
 #####Battlering Ram:
 ![ Battlering Ram Img]( https://s13.postimg.org/ig1iijl3b/Battering_Ram_Icon.jpg)
 
