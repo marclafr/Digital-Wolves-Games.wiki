@@ -40,6 +40,7 @@
 ###Units
 
 ####Infantry:
+Infantry units are unranged foot soldiers, who in general have comparatively low armor and hit points, are relatively slow and usually hold a medium to high attack.
 #####Militia:
 ![Militia Img](https://s21.postimg.org/g8xjlbm1j/Militia.jpg)
 
