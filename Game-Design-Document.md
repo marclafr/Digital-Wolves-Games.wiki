@@ -43,59 +43,59 @@ Infantry units are unranged foot soldiers, who in general have comparatively low
 #####Militia:
 ![Militia Img](https://s21.postimg.org/g8xjlbm1j/Militia.jpg)
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 40 | 4 | 1 | 0.9| 2 | 1 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 40 | 4 | 1 | 0.9| 2 | 1 |1|
 
 #####Man at Arms:
 ![Man at Arms Img]( https://s21.postimg.org/l6b46fo0n/Man_At_Arms_Icon.jpg)
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 45 | 6 | 1 | 0.9| 2 | 1 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 45 | 6 | 1 | 0.9| 2 | 1 |1|
 
 #####Long Swordman:
 ![Long Swordman Img]( https://s21.postimg.org/4u12gp9p3/Longswords_Man_Icon.jpg)
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 60 | 9 | 1 | 0.9| 2 | 1 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 60 | 9 | 1 | 0.9| 2 | 1 |2|
 
 #####Two-Handed Swordman:
 ![Two-Handed Swordman Img]( https://s21.postimg.org/6i07vcnkn/2_Handedswordsman_Icon.jpg)
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 60 | 12 | 1 | 0.9| 2 | 1 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 60 | 12 | 1 | 0.9| 2 | 1 |2|
 
 #####Champion:
 ![Champion Img]( https://s21.postimg.org/q14t4pmc7/Champion_Icon.jpg)
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 70 | 13 | 2 | 0.9| 2 | 1 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 70 | 13 | 2 | 0.9| 2 | 1 |3|
 
 #####Spearman:
 ![Spearman Img]( https://s21.postimg.org/z3xvphbh3/Spearman_Icon.jpg)
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 45 | 3 | 0 | 0.96| 3 | 1 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 45 | 3 | 0 | 0.96| 3 | 1 |1|
 
 #####Pikeman:
 ![Pikeman Img]( https://s21.postimg.org/bobd6e2c7/Pikeman_Icon.jpg)
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 55 | 4 | 1 | 0.96| 3 | 1 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 55 | 4 | 1 | 0.96| 3 | 1 |1|
 
 
 #####Halberdier:
 ![Halberdier Img]( https://s21.postimg.org/uoav6h9p3/Halberdier_Icon.jpg)
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 60 | 6 | 1 | 0.96| 3 | 1 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 60 | 6 | 1 | 0.96| 3 | 1 |2|
 
 
 ***
@@ -105,73 +105,78 @@ Generally speaking, cavalry units are mounted units with high speed, attack, HP,
 #####Scout Cavalry:
 ![ Scout Cavalry Img]( https://s2.postimg.org/evzx09hw9/Scout_Cavalry_Icon.jpg)
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 45 | 3 | 2 | 1.5| 2 | 1 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 45 | 3 | 2 | 1.5| 2 | 1 |1|
 
 #####Light Cavalry:
 ![ Light Cavalry Img]( https://s2.postimg.org/jgh1i2va1/Light_Cavalry_Icon.jpg)
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 60 | 7 | 2 | 1.5| 2 | 1 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 60 | 7 | 2 | 1.5| 2 | 1 |2|
 
 #####Hussar:
 ![ Hussar Img]( https://s2.postimg.org/w5bc1r1eh/Hussar_Icon.jpg)
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 75 | 7 | 2 | 1.5| 1.93 | 1 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 75 | 7 | 2 | 1.5| 1.93 | 1 |2|
 
 #####Knight:
 ![ Knight Img]( https://s2.postimg.org/x8vgdpm1l/Knight_Icon.jpg)
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 100 | 11 | 2 | 1.35| 1.83 | 1 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 100 | 11 | 2 | 1.35| 1.83 | 1 |3|
 
 #####Cavalier:
 ![ Cavalier Img]( https://s2.postimg.org/5t6dw4btl/Cavalier_Icon.jpg)
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 120 | 12 | 3 | 1.35| 1.83 | 1 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 120 | 12 | 3 | 1.35| 1.83 | 1 |3|
 
 #####Paladin:
 ![ Paladin Img]( https://s2.postimg.org/hd6maevh5/Paladin_Icon.jpg)
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 160 | 14 | 4 | 1.35| 1.93 | 1 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 160 | 14 | 4 | 1.35| 1.93 | 1 |4|
 
 #####Camel:
 ![ Camel Img]( https://s2.postimg.org/tvn7qzsgp/Camel_Icon.jpg)
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 100 | 10 | 1 | 1.45| 2 | 1 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 100 | 10 | 1 | 1.45| 2 | 1 |3|
 
 #####Heavy Camel:
 ![ Heavy Camel Img]( https://s2.postimg.org/nlry3zt21/Heavy_Camel_Icon.jpg)
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 120 | 12 | 1 | 1.45| 2 | 1 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 120 | 12 | 1 | 1.45| 2 | 1 |4|
 
 #####Battle Elephant:
+
+Battle Elephant will only appear after wave 10.
+
 ![ Battle Elephant Img]( https://s2.postimg.org/xdz7ndtcp/Battleelephanticon.png)
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 250 | 20 | 4 | 0.85| 2 | 1 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 250 | 20 | 4 | 0.85| 2 | 1 |6|
 
 
 #####Elite Battle Elephant:
+Elite Battle Elephant will only appear after wave 10.
+
 ![ Elite Battle Elephant Img]( https://s2.postimg.org/rtmqcquhl/Elitebattleelephanticon.png)
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 300 | 24 | 5 | 0.85| 2 | 1 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 300 | 24 | 5 | 0.85| 2 | 1 |7|
 
 
 ***
@@ -181,99 +186,108 @@ While being being comparatively frail, all archer units possess a ranged attack,
 #####Archer:
 ![ Archer Img]( https://s24.postimg.org/gbf80uoid/Archer_Icon.jpg)
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 30 | 5 | 0 | 0.96| 2 | 4 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 30 | 5 | 0 | 0.96| 2 | 4 |1|
 
 #####Crossbowman:
 ![ Crossbowman Img]( https://s24.postimg.org/ht0ocet91/Crossbowman_Icon.jpg)
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 35 | 6 | 0 | 0.96| 2 | 5 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 35 | 6 | 0 | 0.96| 2 | 5 |1|
 
 #####Arbalest:
 ![ Arbalest Img]( https://s24.postimg.org/e5gbslvo5/Arbalest_Icon.jpg)
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 40 | 7 | 1 | 0.96| 2 | 5 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 40 | 7 | 1 | 0.96| 2 | 5 |2|
 
 #####Skirmisher:
 ![ Skirmisher Img]( https://s24.postimg.org/5jhnlr91x/Skirmisher_Icon.jpg)
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 30 | 4 | 2 | 0.96| 3 | 4 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 30 | 4 | 2 | 0.96| 3 | 4 |1|
 
 #####Elite Skirmisher:
 ![ Elite Skirmisher Img]( https://s24.postimg.org/tw5zzz4b9/Elite_Skirmisher_Icon.jpg)
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 35 | 5 | 3 | 0.96| 2 | 5 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 35 | 5 | 3 | 0.96| 2 | 5 |1|
 
 #####Cavalry Archer:
 ![ Cavalry Archer Img]( https://s24.postimg.org/bqt1lx4t1/Cavalry_Archer_Icon.jpg)
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 50 | 6 | 1 | 1.4| 2 | 4 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 50 | 6 | 1 | 1.4| 2 | 4 |2|
 
 #####Heavy Cavalry Archer:
 ![ Heavy Cavalry Archer Img]( https://s24.postimg.org/mvi0772j9/Heavy_Cav_Archer_Icon.jpg)
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 60 | 8 | 2 | 1.4| 2 | 4 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 60 | 8 | 2 | 1.4| 2 | 4 |2|
 
 #####Hand Cannoneer:
 ![ Hand Cannoneer Img]( https://s24.postimg.org/o99n2i1sl/Hand_Cannoneer_Icon.jpg)
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 35 | 17 | 1 | 0.96| 3.5 | 7 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 35 | 17 | 1 | 0.96| 3.5 | 7 |3|
 
 
 ***
 
 ####Siege Weapons:
 Siege Weapons are powerful machines that excel at taking enemy buildings down.
+All Siege Weapons are unlocked for the IA after wave 10. Player can't build them.
 #####Battlering Ram:
 ![ Battlering Ram Img]( https://s13.postimg.org/ig1iijl3b/Battering_Ram_Icon.jpg)
+
+This unit will focus walls.
 
 This unit has increased damage against buildings: +125.
 
 This unit has increased armor against arrows: +180.
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 175 | 2 | -5 | 0.5| 5 | 1 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 175 | 2 | -5 | 0.5| 5 | 1 |4|
 
 #####Capped Ram:
 ![ Capped Ram Img]( https://s13.postimg.org/a0by11i87/Capped_Ram_Icon.jpg)
+
+This unit will focus walls.
 
 This unit has increased damage against buildings: +150.
 
 This unit has increased armor against arrows: +190.
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 200| 3 | -5 | 0.5| 5 | 1 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 200| 3 | -5 | 0.5| 5 | 1 |5|
 
 #####Siege Ram:
 ![ Siege Ram Img]( https://s13.postimg.org/ze0j4duh3/Siege_Ram_Icon.jpg)
+
+This unit will focus walls.
 
 This unit has increased damage against buildings: +200.
 
 This unit has increased armor against arrows: +195.
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 270| 4 | -5 | 0.6| 5 | 1 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 270| 4 | -5 | 0.6| 5 | 1 |7|
 
 #####Mangonel:
 ![ Mangonel Img]( https://s13.postimg.org/rg642qh6v/Mangonel_Icon.jpg)
+
+This unit will focus towers.
 
 This unit has increased damage against buildings: +35.
 
@@ -281,12 +295,14 @@ This unit has increased armor against arrows: +10.
 
 This unit has a minimum range of 3. I he is too close he can't attack.
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 50| 40 | 0 | 0.6| 6 | 7 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 50| 40 | 0 | 0.6| 6 | 7 |5|
 
 #####Onager:
 ![ Onager Img]( https://s13.postimg.org/fsc286s1z/Onager_Icon.jpg)
+
+This unit will focus towers.
 
 This unit has increased damage against buildings: +45.
 
@@ -294,12 +310,14 @@ This unit has increased armor against arrows: +10.
 
 This unit has a minimum range of 3. I he is too close he can't attack.
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 60| 50 | 0 | 0.6| 6 | 8 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 60| 50 | 0 | 0.6| 6 | 8 |6|
 
 #####Siege Onager:
 ![ Siege Onager Img]( https://s13.postimg.org/tbswdw613/Siege_Onager_Icon.jpg)
+
+This unit will focus towers.
 
 This unit has increased damage against buildings: +60.
 
@@ -307,9 +325,9 @@ This unit has increased armor against arrows: +12.
 
 This unit has a minimum range of 3. I he is too close he can't attack.
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 70| 75 | 0 | 0.6| 6 | 8 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 70| 75 | 0 | 0.6| 6 | 8 |7|
 
 #####Scorpion:
 ![ Scorpion Img]( https://s13.postimg.org/cziuo5rpj/Scorpion_Icon.jpg)
@@ -318,9 +336,9 @@ This unit has increased armor against arrows: +5.
 
 This unit has a minimum range of 2. I he is too close he can't attack.
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 40| 15 | 0 | 0.65| 3.6 | 7 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 40| 15 | 0 | 0.65| 3.6 | 7 | 3|
 
 #####Heavy Scorpion:
 ![ Heavy Scorpion Img]( https://s13.postimg.org/kofozvs7b/Heavy_Scorpion_Icon.jpg)
@@ -329,36 +347,41 @@ This unit has increased armor against arrows: +7.
 
 This unit has a minimum range of 2. I he is too close he can't attack.
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 50| 20 | 0 | 0.65| 3.6 | 7 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 50| 20 | 0 | 0.65| 3.6 | 7 | 4|
 
 #####Bombard Cannon:
 ![ Bombard Cannon Img]( https://s13.postimg.org/6s7gnzvyf/Bombard_Cannon_Icon.jpg)
+
+This unit will focus towers.
 
 This unit has increased damage against buildings: +200.
 
 This unit has a minimum range of 5. I he is too close he can't attack.
 
-|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|
-|:---------:|:------:|:-----:|:----:|:-----------:|:---:|
-| 80| 40 | 2 | 0.7| 6.5 | 10 |
+|Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
+| 80| 40 | 2 | 0.7| 6.5 | 10 | 8 |
 
 
 ####Suicidal:
 
 This kind of units explode and disappear once they attacked.
+Suicidal units will appear after wave 10. Player can't train them.
 
 #####Petard:
 ![ Petard Img]( https://s22.postimg.org/5yoswk2z5/Petard_Icon.jpg)
+
+This unit will focus walls.
 
 This unit has increased damage against walls: +900.
 
 This unit has increased damage against buildings: +500.
 
-|Hit Points | Attack | Armor | Speed| Range|
-|:---------:|:------:|:-----:|:----:|:---:|
-| 50 | 40 | 1 | 0.8| 1 |
+|Hit Points | Attack | Armor | Speed|Range|Cost for IA|
+|:---------:|:------:|:-----:|:----:|:---:|:---------:|
+| 50 | 40 | 1 | 0.8| 1 |3 |
 
 
 [Return to Index](#index)
