@@ -365,6 +365,10 @@ This unit has increased damage against buildings: +500.
 [Return to Index](#index)
 
 ###Resource management
+All 4 original resources from age are in the game (food, wood, gold and quarry).
+There will be an special isolated area where you can collect all of them with your resource buildings, this place will have infinite resorces, so you can't run off of them.
+There will be also some upgrades in order to collect resources faster, every time you upgrade a resource another villager will appear in that resource and your production will increase.
+There will be a forest, a farms, a gold mine and a quarry.
 
 [Return to Index](#index)
 
