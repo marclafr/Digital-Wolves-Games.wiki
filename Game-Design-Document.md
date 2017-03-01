@@ -373,6 +373,12 @@ There will be a forest, a farms, a gold mine and a quarry.
 [Return to Index](#index)
 
 ###Investigations
+Resources Upgrade x4 (one for each resource).
+Investigation: "Elemental" in order to investigate all other tower upgrades.
+When this is done you can investigate one for each elemntal upgrade: one for fire, another one for ice and the last one for air upgrades.
+
+3 investigations for each type: Infantry, Archers and Cavalry.
+One to unlock them, one to upgrade their attack, and another one to upgrade their defense.
 
 [Return to Index](#index)
 
