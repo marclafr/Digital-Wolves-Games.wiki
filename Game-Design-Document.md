@@ -12,9 +12,8 @@
  4.   [Investigations](#investigations)
 5. [Map](#map)
  1.   [Minimap](#minimap)
-6. [UI](#ui)
-7. [Gameplay phases](#gameplay-phases)
-8. [Controls](#controls)
+6. [Gameplay phases](#gameplay-phases)
+7. [Controls](#controls)
 
 
 ##Overview
@@ -387,10 +386,7 @@ One to unlock them, one to upgrade their attack, and another one to upgrade thei
 [Return to Index](#index)
 
 ###Minimap
-
-[Return to Index](#index)
-
-##UI
+There will be a minimap in order to move in the map in an easier way.
 
 [Return to Index](#index)
 
@@ -399,5 +395,9 @@ One to unlock them, one to upgrade their attack, and another one to upgrade thei
 [Return to Index](#index)
 
 ##Controls
+ The game controles are based in a mouse and keyboard. While the keyboard can be used for  “hot-keys” the mouse is used for most of the game’s control:
+- left click: select units or buildings and interact with ui (mainlly click buttons)
+- left click and drag: grup selection of units and multi wall consturction.
+- right click: is used to move selected units, chose targets and to change spawn destination of buildings that produce units.
 
 [Return to Index](#index)
