@@ -394,6 +394,7 @@ There will be a minimap in order to move in the map in an easier way.
 Waves: 
 The game will start once the player clicked a button, after this, the player will start collecting resources and the first wave will appear.
 ![Start Button Img](website)
+
 Once a wave is cleared you have 25 seconds until the next one appears, however, if you want to get a good score, you can make the next wave appear inmediatly by clicking the button. There is no limit in the number of waves you can face at the same time, so be careful!
 
 Each wave, the enemy have a number of resources, the number of units and the kind of unit that appears is random, but every new wave the enemy has more resources.
