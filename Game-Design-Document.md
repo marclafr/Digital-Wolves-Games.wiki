@@ -406,6 +406,28 @@ One to unlock them, one to upgrade their attack, and another one to upgrade thei
 
 ##Map
 
+###Map Specifications
+
+Map dimensions: -x- (- x - pixels).
+
+Terrain Tileset: -.
+
+Terrain Tiles size: 96x47 pixels.
+
+![Map with information](a)
+
+- Resource zone: the player will be able to upgrade the buildings in order to improve the yield and get more resources in less time. There won't be any conflict. The university will be in that zone in order to upgrade different things.
+
+- Apparition zone: The enemies will appear in this spot and follow the path to the gate.
+
+- First zone: **Path**: In this zone, the player won't be able to edificate inside it, however he can build towers between them, with the adventadge that enemy units without range won't be able to destroy them.
+
+- Second zone: **Open Zone**: In this zone, the player can build everything he want wherever he wants, from towers to walls. He can use those walls in order to make the enemy take a longer path than they should, but be careful! If the path is too long, some units may destroy the walls or the towers!
+
+- Soldiers training zone: In those zones you can use your resorces to train some soldiers to fight the enemy.
+
+- City Wall Entrance: Your enemy objective and what you must defend! If they destroy this wall your city won't be able to survive and you will lose the game.
+
 [Return to Index](#index)
 
 ###Minimap
