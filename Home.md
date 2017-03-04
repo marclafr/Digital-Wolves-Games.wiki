@@ -24,3 +24,13 @@ Each member will speciallisize in a branch during the development of the game:
 |QA | Marc Samper|https://github.com/marcsamper|
 
 ##Index
+
+1. [History of Age of Empires II: The Age of Kings](https://github.com/marclafr/Digital-Wolves-Games/wiki/History-of-Age-Of-Empires-II:-The-Age-of-Kings): A general analysis of the original game.
+2. [Game Design Document](https://github.com/marclafr/Digital-Wolves-Games/wiki/Game-Design-Document): History of the game and its objectives, game pilars, gameplay phases and controls.
+3. [UI Document](): Menus and HUD, from a technical and artistic point of view.
+4. [Audio Bible](https://github.com/marclafr/Digital-Wolves-Games/wiki/Audio-Bible): Musics and effects we are going to use and links to the resource files.
+5. [Art Bible](): All art that we will use. Animations analysis.
+6. [Tech Document](): UML, code style, target hardware, performance budgets, branching policy,
+version list, changelist and build delivery method. 
+7. [QA Plan](): How stabilization will happen.
+8. [Production Plan](): General calendar of work (sprints and milestones), risk and contingency list, record of the meetings and log of average estimation deviation.
