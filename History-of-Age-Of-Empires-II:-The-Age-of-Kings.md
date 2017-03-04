@@ -1,6 +1,5 @@
 ##Similar games
-Genre, compare to similar games, market positioning.
-
+By that time, there were similar games like Age of Empires II, such as StarCraft (1998), Command & Conquer: Tiberian Sun(1999), Seven Kingdoms II: The Fryhtan Wars(1999) and Homeworld(1999), which was also remastered in 2015.
 
 ##Market positioning
 Three months after its release, two million copies of The Age of Kings had been shipped, and it topped sales charts in seven countries.
@@ -8,7 +7,6 @@ Three months after its release, two million copies of The Age of Kings had been 
 Also, thanks to its HD version, the game is still successful, right now (04/03/2017, at 13:12) there are 7,717 players online in Steam, while the top of the day was 11,207.
 
 ##Technical profile
-hardware baseline (cpu, gpu, memory), original resolution, fps, etc.
 
 ###Original:
 - Operating system: Microsoft Windows 95, Microsoft Windows 95 or later, Microsoft Windows NT 4.0 or later, Microsoft Windows 98.
