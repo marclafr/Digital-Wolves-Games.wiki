@@ -18,13 +18,31 @@
 
 ##Overview
 
+In this game, being the commander from one of your civilization outpost, this land is quite new and unexplored to your empire. One day the people from this land started attacking you, you send a report to your king as you predict you will need some reinforcements, but those will take some time to get here. Defend your position meanwhile!
+
+You will be able to collect and use different resources in order to build defensive buildings, train soldiers or do different investigations to improve all those.
+
+You will need a solid strategy to survive those attacks before the reinforcements come.
+
+Will you be able to survive?
+
+Show them they can't mess with you!
+
 [Return to Index](#index)
 
 ##Objectives
 
+The objective of the game is to defend your city until the reinforcements come.
+
+The player will win once the time counter is over (30 minutes) and will lose if the enemy destroys the wall to the city.
+
 [Return to Index](#index)
 
 ##History
+
+It is the year 1484; a new civilization emerged thanks to the union of some of the most powerful civilizations from that time. Thanks to this and the lack of war, there has been some technological advances and new knowledge. In order to explore the world, you, a commander of its military, have been sent to explore a new unexplored and unknown zone of the world.
+
+The time has passed, your camp has grown enough to disconcert the other civilizations that live there, and one day they decide to attack you. Fortunately you found out before the first attack, and you are able to send a report to your king as you predict you will need some reinforcements, but those will take some time to get here, meanwhile you'll have to manage alone. Your camp is really well placed to defend, if you can handle your enemies until the reinforcements get here, they won't stand a chance.
 
 [Return to Index](#index)
 
@@ -414,7 +432,7 @@ Terrain Tileset: -.
 
 Terrain Tiles size: 96x47 pixels.
 
-![Map with information](a)
+![Map with information](https://s8.postimg.org/yfr3lo95h/map.jpg)
 
 - Resource zone: the player will be able to upgrade the buildings in order to improve the yield and get more resources in less time. There won't be any conflict. The university will be in that zone in order to upgrade different things.
 
