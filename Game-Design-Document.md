@@ -424,6 +424,8 @@ One to unlock them, one to upgrade their attack, and another one to upgrade thei
 
 ##Map
 
+![Map](https://s22.postimg.org/4sqfugstt/map.jpg)
+
 ###Map Specifications
 
 Map dimensions: -x- (- x - pixels).
@@ -432,7 +434,7 @@ Terrain Tileset: -.
 
 Terrain Tiles size: 96x47 pixels.
 
-![Map with information](https://s8.postimg.org/yfr3lo95h/map.jpg)
+![Map with information](https://s15.postimg.org/vol0ifegb/map_info.jpg)
 
 - Resource zone: the player will be able to upgrade the buildings in order to improve the yield and get more resources in less time. There won't be any conflict. The university will be in that zone in order to upgrade different things.
 
