@@ -49,7 +49,7 @@ Will initialization without list.
 Ej:
 
 
-# Traget hardware
+# **Traget hardware**
 
 At the moment, we will focus to launch the game on PC platform. If succes we will propose to expand maybe on another platform.
 Our minimum specifications will be the hardwere of our university laptops.
@@ -59,12 +59,21 @@ Our minimum specifications will be the hardwere of our university laptops.
 - Intel Core I3
 - AMD Radeon..
 
-# Performance budgets
+# **Performance budgets**
 
 To improve our game we will use Dr.Memory. To clean up all memory leaks.
 
 Also we will use some program to measure the function timings... We will use like a guide to control and distribute time on functions.
 
-# Branching policy
+# **Branching policy**
 
-We will not use 
+We will not use branches at least during productiond and alpha phases. But if is necessary during the QA phase we are allowed to brunch if is necessary.
+
+# **Version list**
+
+**Release 0.1V (Day/month)**
+- Entity manager system
+- Implemention of units
+- UI basics
+
+# **Delivery method**
