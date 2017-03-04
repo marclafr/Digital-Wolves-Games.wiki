@@ -1,6 +1,8 @@
 ##Similar games
 Genre, compare to similar games, market positioning.
 
+
+##Market positioning
 Three months after its release, two million copies of The Age of Kings had been shipped, and it topped sales charts in seven countries.
 
 Also, thanks to its HD version, the game is still successful, right now (04/03/2017, at 13:12) there are 7,717 players online in Steam, while the top of the day was 11,207.
