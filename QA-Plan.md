@@ -92,5 +92,5 @@ This is the flow chart to determine how the process in Beta stage will be done:
 ![](https://github.com/marcsamper/Project-QA-Image/blob/master/2.PNG)
 
 
-
+[Return to Start](#qa plan)
 
