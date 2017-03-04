@@ -9,7 +9,7 @@ Sound effects are going to complement the music to take the player to a medieval
 Link [here] (https://drive.google.com/drive/folders/0B80NMU66y2vgVDdiTWZiWmVCa0E?usp=sharing) to the buildings sounds
 
 ####To Build
-*Construction01
+* Construction01
 
 ###Units
 Link [here](https://drive.google.com/drive/folders/0B80NMU66y2vgeTNhRHdqRG9OdE0?usp=sharing) for the units sounds
