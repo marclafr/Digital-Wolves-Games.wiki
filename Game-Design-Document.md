@@ -48,8 +48,6 @@ The time has passed, your camp has grown enough to disconcert the other civiliza
 
 ##Game Pilars
 
-[Return to Index](#index)
-
 ###Buildings
 
 [Return to Index](#index)
