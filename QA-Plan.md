@@ -19,10 +19,10 @@ Priority will indicate the urgency with which it would need to be fixed. There a
 
 Severity would indicate the effect it has on the system in terms of its impact.    
 
-·S1 (Critical): A defect that completely blocks testing of the product is a critical defect.  
-·S2 (Major): The functionality does not work as it should or is very far from working as it should.  
-·S3 (Moderate): A slight defect, but still exhibiting an unacceptable behaviour on the functionality.  
-·S4 (Low): A minor error that minimally affects the functionality.  
+- S1 (Critical): A defect that completely blocks testing of the product is a critical defect.  
+- S2 (Major): The functionality does not work as it should or is very far from working as it should.  
+- S3 (Moderate): A slight defect, but still exhibiting an unacceptable behaviour on the functionality.  
+- S4 (Low): A minor error that minimally affects the functionality.  
 
 ##STATUS:
 
