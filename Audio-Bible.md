@@ -19,6 +19,9 @@ Everytime you build a tower it will alternate those sounds
 #####Upgrade sound
 * Keep01
 
+#####Fire sound
+* Canon01
+
 ####Walls
 
 #####To Build
@@ -40,4 +43,54 @@ Everytime university is clicked and wasn't focused. If it was focused the sound 
 * Siege_Workshop
 
 ###Units
+***
 Link [here](https://drive.google.com/drive/folders/0B80NMU66y2vgeTNhRHdqRG9OdE0?usp=sharing) for the units sounds
+
+####Villager
+* Villager
+
+####Infantry
+* Swordfight01
+* Swordfight02
+* Swordfight03
+
+* Warrior_Fighting01
+* Warrior_Fighting02
+* Warrior_Fighting03
+
+* Stab01
+* Stab02
+
+*Spear01
+
+* Male_Death01
+* Male_Death02
+* Male_Death03
+* Male_Death04
+* Male_Death05
+
+#####Cavalry
+* Horse_Snort04
+* Horse_Snort05
+* Horse_Snort07
+
+* Horse_Running02
+
+* Cavalry_Death01
+* Cavalry_Death05
+
+#####Archers
+* Arrow01
+* Arrow02
+* Arrow04
+* Ballista01
+* Ballista04
+
+#####Siege
+* Battering_Ram01
+* Catapult01
+* Trebuchet_Firing01
+
+*Siege_destroyed01
+
+
