@@ -56,3 +56,5 @@ The African Kingdoms introduces four new civilizations: the Berbers, Ethiopians,
 
 - Age of Empires II HD: Rise of the Rajas(2016):
 Rise of the Rajas introduces four new civilizations (Burmese, Malays, Khmer, and Vietnamese; each with its own fully voice-acted campaign) as well as an all-new map type with new environments, new units and improved AI.
+
+[Return to Start](#similar-games)
