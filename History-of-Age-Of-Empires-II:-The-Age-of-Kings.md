@@ -1,3 +1,34 @@
+##Similar games
+Genre, compare to similar games, market positioning.
+
+Three months after its release, two million copies of The Age of Kings had been shipped, and it topped sales charts in seven countries.
+
+Also, thanks to its HD version, the game is still successful, right now (04/03/2017, at 13:12) there are 7,717 players online in Steam, while the top of the day was 11,207.
+
+##Technical profile
+hardware baseline (cpu, gpu, memory), original resolution, fps, etc.
+
+###Original:
+- Operating system: Microsoft Windows 95, Microsoft Windows 95 or later, Microsoft Windows NT 4.0 or later, Microsoft Windows 98.
+- Min Supported Color Depth: 8-bit (256 colors).
+- Min Player Connection Speed: 28.8 Kbps.
+- RAM Size: 32 MB.
+- Hard Drive Space: 200 MB.
+- Additional Requirements: 4x CD-ROM, DVD-ROM, mouse or compatible device, SVGA monitor, sound card, speakers.
+- Min Processor Speed: 166 MHz.
+- Disk: 300 MB.
+- RAM: 32 MB.
+- VRAM: 2 MB.
+- Processor type: Pentium (recommended:III).
+
+###HD Version:
+- OS: Windows Vista, 7, 8 Pro+.
+- Processor: 1.2GHZ CPU.
+- Memory: 1 GB RAM.
+- Graphics: DirectX 9.0c Capable GPU.
+- DirectX®: 9.0c.
+- Hard Drive: 2 GB HD space.
+
 ##History of Age Of Empires II
 
 Age of Empires II: The Age of Kings is a real-time strategy videogame (RTS) developed by Ensemble Studios and published by Microsoft. Released in 1999 for Windows and Mac OS, it was the second game in the successful Age of Empires series.
