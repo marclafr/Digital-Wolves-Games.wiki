@@ -32,5 +32,5 @@ Each member will speciallisize in a branch during the development of the game:
 5. [Art Bible](): All art that we will use. Animations analysis.
 6. [Tech Document](https://github.com/marclafr/Digital-Wolves-Games/wiki/Tech-Document): UML, code style, target hardware, performance budgets, branching policy,
 version list, changelist and build delivery method. 
-7. [QA Plan](): How stabilization will happen.
+7. [QA Plan](https://github.com/marclafr/Digital-Wolves-Games/wiki/QA-Plan): How stabilization will happen.
 8. [Production Plan](): General calendar of work (sprints and milestones), risk and contingency list, record of the meetings and log of average estimation deviation.
