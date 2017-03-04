@@ -5,6 +5,26 @@ This document describes all sounds for Age Of Empires 2 : Defenders
 Age Of Empires 2 : Defenders is based on the medieval age. Music will be epic medieval songs like The Lord of The Rings. The idea is to pass on the sensation of epicness during the game.
 Sound effects are going to complement the music to take the player to a medieval age. To swords fighting, arrows and buildings being build to fire, ice and explosions.
 
+###Music
+***
+Link [here](https://drive.google.com/drive/folders/0B80NMU66y2vgbjJETXlzamQ5ZE0) to the music library
+
+####Enviroment
+#####Build phase
+* Music03
+* Music06
+* Music07
+* Music10
+* Music11
+* Music12
+
+
+#####Combat phase
+* Music09
+* Music14
+* Music18
+* Music20
+
 ###Buildings
 ***
 Link [here] (https://drive.google.com/drive/folders/0B80NMU66y2vgVDdiTWZiWmVCa0E?usp=sharing) to the buildings sounds
@@ -91,6 +111,25 @@ Link [here](https://drive.google.com/drive/folders/0B80NMU66y2vgeTNhRHdqRG9OdE0?
 * Catapult01
 * Trebuchet_Firing01
 
-*Siege_destroyed01
+* Siege_destroyed01
 
+###Menu and UI
+***
+Link [here](https://drive.google.com/drive/folders/0B80NMU66y2vgVzlOclJUTFdUams?usp=sharing) to the Menu and UI sounds library
 
+####Menu background music
+* Main_Theme01
+* Main_Theme02
+* Main_Theme03
+
+####End Game
+* Won_Game01
+* Won_Game02
+* Lost_Game01
+* Lost_Game02
+* Credits01
+* Credits02
+
+####UI Option
+Everytime a UI option is focused
+* Ui Option
