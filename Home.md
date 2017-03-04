@@ -1,8 +1,8 @@
-#*Game name*
+#Age Of Empires 2: Defenders
 
 ##Intro
 
-*Game name* is a game for the Project 2 subject on the Design and Development of Videogames degree at Centre de la Imatge i la Tecnologia Multimedia (CITM), Terrassa. Our aim will be to create a Tower Defense with some mechanics, units, buildings and art from Age of Empires II: The Age of Kings, developed by Ensemble Studios.
+Age Of Empires 2: Defenders is a game for the Project 2 subject on the Design and Development of Videogames degree at Centre de la Imatge i la Tecnologia Multimedia (CITM), Terrassa. Our aim will be to create a Tower Defense with some mechanics, units, buildings and art from Age of Empires II: The Age of Kings, developed by Ensemble Studios.
 
 ![Age Of Empires II: Defenders](https://s7.postimg.org/69eqacmi3/Portada_1.png)
 
