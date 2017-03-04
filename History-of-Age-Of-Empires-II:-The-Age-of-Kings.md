@@ -22,12 +22,20 @@ hardware baseline (cpu, gpu, memory), original resolution, fps, etc.
 - Processor type: Pentium (recommended:III).
 
 ###HD Version:
+Requirements:
 - OS: Windows Vista, 7, 8 Pro+.
 - Processor: 1.2GHZ CPU.
 - Memory: 1 GB RAM.
 - Graphics: DirectX 9.0c Capable GPU.
 - DirectX®: 9.0c.
 - Hard Drive: 2 GB HD space.
+
+The game runs at the same resolution from your desktop.
+
+Max FPS can be changed by typping "setmaxfps *number*", though in single player are set to 60 and in multiplayer at 30 by default.
+
+
+
 
 ##History of Age Of Empires II
 
