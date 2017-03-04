@@ -8,8 +8,35 @@ Sound effects are going to complement the music to take the player to a medieval
 ###Buildings
 Link [here] (https://drive.google.com/drive/folders/0B80NMU66y2vgVDdiTWZiWmVCa0E?usp=sharing) to the buildings sounds
 
-####To Build
+####Towers
+
+#####To Build
+Everytime you build a tower it will alternate those sounds
 * Construction01
+* Construction02
+
+#####Upgrade sound
+* Keep01
+
+####Walls
+
+#####To Build
+* Wall01
+
+#####Upgrade sound
+* Keep01
+
+####Obelisk
+When its build
+* Wonder
+
+####University
+Everytime university is clicked and wasn't focused. If it was focused the sound doesn't do anything
+* University
+
+####Hill Fort
+Everytime university is clicked and wasn't focused. If it was focused the sound doesn't do anything
+* Siege_Workshop
 
 ###Units
 Link [here](https://drive.google.com/drive/folders/0B80NMU66y2vgeTNhRHdqRG9OdE0?usp=sharing) for the units sounds
