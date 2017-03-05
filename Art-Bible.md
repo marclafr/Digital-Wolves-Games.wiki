@@ -86,14 +86,15 @@ On this building some chivalry can be created. It must have an stable with horse
 
 ***
 ###Town Center
-The Town Center is where all the resources are kept and the building you have to protect.
-Made of wood.
+The Town Center is where all the resources are kept and the building you have to protect.  
+Made of wood and stone.
 >fotos del town center
 
-
-
-
 ###University
+The building where you can buy all the upgrades.  
+Made of stone.
+
+>fotos de la universitat
 
 #Art Of Resources
 
