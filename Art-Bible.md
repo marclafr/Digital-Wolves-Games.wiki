@@ -64,10 +64,38 @@ Same as the previous one but made of black stone.
 >Fotos de muralla
 
 ***
-###
-Obelisk
+###Obelisk
 The obelisk is the "magical" building. It's mini tower that increases other buildings attributes. Like the range of fire, the damage...  
-A thin structure that only takes one tile 
+A thin structure of stone that only takes one tile and 1,5/1(simple unit) of heith.
+
+>foto de l'obelisk
+
+***
+###Unit Building
+There are two types of Units Buildings. One is the Barrack and the other the Stable. They are designed to create units when the players make the command. Those buildings can't be destroyed by the enemies.  
+The idea is to make the most caracteristic symbols on each building.  
+The size must be 2.3/1(simple unit).
+
+#####Barracks
+On this building some infantry can be created. Some caracteristic zones as the combat zone.
+>Fotos de barracks
+
+#####Stable
+On this building some chivalry can be created. It must have an stable with horses on it
+>Fotos de lestable
+
+***
+###Town Center
+The Town Center is where all the resources are kept and the building you have to protect.
+Made of wood.
+>fotos del town center
+
+
+
+
+###University
+
+#Art Of Resources
 
 #Art of the units
 
