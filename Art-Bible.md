@@ -7,8 +7,10 @@ The isometric view creates a simulate 3D despite its 2D. Clear and bright colour
 There are going to be 3 main terrains for the map:
 ####Grass
 >imatge de herba
+
 ####Sand
 >imatge de sorra
+
 ####Water
 >imatge d'aigua
 
