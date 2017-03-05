@@ -1,9 +1,26 @@
 #Art Style
+***
+Our game is set on the medieval age. The idea is to bring the player to an epic battle. The world style is from the original Age of Empires II, so all the sprites/tiles/images are from the original game.  
+The isometric view creates a simulate 3D despite its 2D. Clear and bright colours will be used on this game. Dark colours aren't made for the style we are trying to pass on the player.
 
 #Art of the map
+There are going to be 3 main terrains for the map:
+####Grass
+imatge de herba
+####Sand
+imatge de sorra
+####Water
+imatge d'aigua
+
+The combination of those terrains will be tiles with half of one terrain, half the other terrain.
+Foto de la combinació
+Water is going to be visual infromation for no walkable tiles.
+
 
 #Art of the buildings
 
 #Art of the units
 
-#UI
+#UI_menu
+
+#UI_ingame
