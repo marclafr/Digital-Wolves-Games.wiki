@@ -98,8 +98,58 @@ Made of stone.
 
 #Art Of Resources
 
+The resources are going to be the ones that the player need to build and upgrade. There are 4 types of them(food, wood, gold and quarry). There will be an special isolated area where you can collect all of them with your resource buildings, this place will have infinite resorces, so you can't run off of them.
+
+#####Wood
+To get wood the villagers go to the main town to a forest.
+>Foto del bosc
+
+
+#####Stone
+To get stone the villagers go to the main town to some rocks.
+>Foto de pedra
+
+
+#####Food
+To get food the villagers go to the main town to a farm.
+>Foto de la granja
+
+
+#####Gold
+To get gold the villagers go to the main town to a gold mine
+>Foto de la mina d'or
+
+
 #Art of the units
 
+###Infantry
+
+###Archers
+
+###Cavalry
+
+###Siege
+
+
+
 #UI_menu
+>foto del menu
+
+It will have some interactive bottons:
+* Single Player option: To start game
+* Credits option: Information of our group
+* Close Option: To close the game
+
+
 
 #UI_ingame
+>Foto de la ui_Ingame
+
+During gameplay, some elements will display information and other where the player can interact
+Information:  
+On the top left corner there are the resources count. To display the resources the player has collected.
+On the bottom center, it will be displayed the information about the building.
+
+Interaction:
+On the right bottom corner, there's the minimap. The player can move the camera around the minimap and see what's going on in the game.
+On the bottom left corner will be displayed all the interaction buildings that the selected building has. 
