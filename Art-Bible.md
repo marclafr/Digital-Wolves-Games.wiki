@@ -43,6 +43,7 @@ This tower can have stone and wood equally. Tower inspired on the chinese towers
 #####Bombard towers
 The same style as the normal towers despite that on the shooting area there are canons.
 >fotos de canons
+
 ***
 ###Walls
 Walls are the second core building of the game. The design of the wall is to pass on that are heavy structures. We all have an idea of how is a wall. This section is to specify how are made.  
