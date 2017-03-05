@@ -18,7 +18,8 @@ Water is going to be visual infromation for no walkable tiles.
 
 
 #Art of the buildings
-
+###Towers
+Towers are the core of the game. They are designed to shoot the enemy as soon as they walk into their range. Towers are made of wood and stone, depending on their upgrade level. The idea is to make the towers as similar as they looked on the medieval age.
 #Art of the units
 
 #UI_menu
