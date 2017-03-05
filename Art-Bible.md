@@ -1,5 +1,4 @@
 #Art Style
-***
 Our game is set on the medieval age. The idea is to bring the player to an epic battle. The world style is from the original Age of Empires II, so all the sprites/tiles/images are from the original game.  
 The isometric view creates a simulate 3D despite its 2D. Clear and bright colours will be used on this game. Dark colours aren't made for the style we are trying to pass on the player.
 
@@ -121,16 +120,26 @@ To get gold the villagers go to the main town to a gold mine
 
 
 #Art of the units
+All the units are basically tipical medieval army units. The human ones are infantry, archers and cavalry. Then there are the siege weapons where we can find catapults, ballistas and a battering ram.  
+All the units are specified on the GDD:Units section, here is only to explain the art(references) and specify which colours are used on each group.
 
 ###Infantry
+Infantry are the mele units. It goes from militia to spearman and two-handed swordman.  
+Are tanky units so they are strong with some iron armor, like helmets.
+>infantry foto
 
 ###Archers
+Archers ar the ranged units. Are weak than the infantry so they must look thiner and with less armor.  
+>archers foto
+
 
 ###Cavalry
+Cavalry are the fastest units. 
+>cavalry foto
 
 ###Siege
-
-
+Perfect to take down walls fast.
+>siege foto
 
 #UI_menu
 >foto del menu
