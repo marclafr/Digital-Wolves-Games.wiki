@@ -36,6 +36,10 @@ Basically made of stone. This tower should pass on the feeling of cold.
 The main coulour is white.
 >fotos de torre de gel
 
+#####Air Tower
+This tower can have stone and wood equally. Tower inspired on the chinese towers. Chinese roof pass on the feeling like if the tower are in harmony with the wind.
+<fotos de la torre de aire
+
 
 #Art of the units
 
