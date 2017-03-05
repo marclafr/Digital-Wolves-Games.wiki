@@ -38,8 +38,35 @@ The main coulour is white.
 
 #####Air Tower
 This tower can have stone and wood equally. Tower inspired on the chinese towers. Chinese roof pass on the feeling like if the tower are in harmony with the wind.
-<fotos de la torre de aire
+>fotos de la torre de aire
 
+#####Bombard towers
+The same style as the normal towers despite that on the shooting area there are canons.
+>fotos de canons
+***
+###Walls
+Walls are the second core building of the game. The design of the wall is to pass on that are heavy structures. We all have an idea of how is a wall. This section is to specify how are made.  
+The main material is wood, and on the heavy ones stone. Their main objective is to protect other buildings and resist enemies attacks.  
+The wall have two structures, the wall and the edge of the wall which is like a mini tower.  
+The size of the walls must be like 1.5/1(simple unit) 
+
+#####Simple Wall
+Basically made of wood. Inspired on the wood fort building
+>Fotos de la simple wall
+
+#####Upgrade 1 wall
+Made of stone.
+>Fotos de muralla upgrade
+
+#####Upgrade 2 wall
+Same as the previous one but made of black stone.
+>Fotos de muralla
+
+***
+###
+Obelisk
+The obelisk is the "magical" building. It's mini tower that increases other buildings attributes. Like the range of fire, the damage...  
+A thin structure that only takes one tile 
 
 #Art of the units
 
