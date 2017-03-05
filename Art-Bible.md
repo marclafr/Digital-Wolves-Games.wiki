@@ -24,6 +24,7 @@ Towers are the core of the game. They are designed to shoot the enemy as soon as
 Basically made of wood
 fotos de la torre simple (wood)
 
+#####Fire Tower
 
 #Art of the units
 
