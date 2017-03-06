@@ -454,7 +454,7 @@ There will be a minimap in order to move in the map in an easier way.
 
 [Return to Index](#index)
 ##Activity Loops Flow Chart
-![image](https://postimg.org/image/nk1085qfn/)
+![Flow Chart](https://s21.postimg.org/7lsai0w7r/Activity_Loops.png)
 ##Gameplay phases
 Waves: 
 The game will start once the player clicked a button, after this, the player will start collecting resources and the first wave will appear.
