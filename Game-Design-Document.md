@@ -102,7 +102,7 @@ A building that increases the damage of the towers around it.
 
 |  HP  |Bonus Damage | Cost to Build | Build Time |Image|
 |:----:|:-----------:|:------------:|:----------:|:----:|
-|  500 |      5      |   300w 400g  | 10 seconds | ![Obelisk Image](a) |
+|  500 |      5      |   300w 400g  | 10 seconds | ![Obelisk Image](https://s30.postimg.org/okejxx9kx/Egy_obelisk.jpg) |
 
 
 ####University
