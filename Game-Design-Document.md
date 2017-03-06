@@ -72,14 +72,14 @@ On the other hand, the Bombard Towers and its upgrades are more expensive and ta
 
 |    Name    |  HP  | Attack | Rate Of Fire|Range|Cost to Build(*) | Build Time |Image|
 |:----------:|:----:|:------:|:-----------:|:---:|:------------:|:----------:|:----:|
-| Tower      | 1000 |   12   |      1      |  8  |   50w 125s   |  7 seconds | ![Tower Image](a) |
-| Fire Tower | 1500 |   20   |      1      |  8  |   100g 100s  |      -     | ![Fire Tower Image](a) |
-| Ice Tower  | 1500 |15 (+10% speed reduction)|1|8|   100g 150s  |      -     | ![Ice Tower Image](a) |
+| Tower      | 1000 |   12   |      1      |  8  |   50w 125s   |  7 seconds | ![Tower Image](https://s9.postimg.org/e7j7ijfbz/Tower.png) |
+| Fire Tower | 1500 |   20   |      1      |  8  |   100g 100s  |      -     | ![Fire Tower Image](https://s9.postimg.org/kvb7re9gf/Tower_Fire.png) |
+| Ice Tower  | 1500 |15 (+10% speed reduction)|1|8|   100g 150s  |      -     | ![Ice Tower Image](https://s9.postimg.org/c1kbaamhr/Tower_Ice.png) |
 | Air Tower  | 1250 |   12   |      0.5    |  10 |   150g 100s  |      -     | ![Air Tower Image](https://s28.postimg.org/b4aoa45st/Tower_Air.png) |
-|Bombard Tower|1000|20 (+5 splash)|   2   |  7  | 50w 50g 150s | 12 seconds | ![Bombard Image](a) |
-|Fire Bombard Tower|1500|23 (+7 splash)|   2   |  7  |   150g 125s  |      -     | ![Fire Bombard Image](a) |
-|Ice Bombard Tower|1500|20 (+5dmg and +5% speed reduction splash)|2|7|150g 175s|      -     | ![Ice Bombard Image](a) |
-|Air Bombard Tower|1250|20 (+5 splash)|   1   |  9  |   200g 125s  |      -     | ![Air Bombard Image](a) |
+|Bombard Tower|1000|20 (+5 splash)|   2   |  7  | 50w 50g 150s | 12 seconds | ![Bombard Image](https://s9.postimg.org/qgxmvga5b/Bombard.png) |
+|Fire Bombard Tower|1500|23 (+7 splash)|   2   |  7  |   150g 125s  |      -     | ![Fire Bombard Image](https://s9.postimg.org/svpifvqe7/Bombard_Fire.png) |
+|Ice Bombard Tower|1500|20 (+5dmg and +5% speed reduction splash)|2|7|150g 175s|      -     | ![Ice Bombard Image](https://s9.postimg.org/5irgxdaan/Bombard_Ice.png) |
+|Air Bombard Tower|1250|20 (+5 splash)|   1   |  9  |   200g 125s  |      -     | ![Air Bombard Image](https://s9.postimg.org/h5bkyhxlr/Bombard_Air.png) |
 
 (*)f = food. w = wood. g = gold. s = stone.
 
@@ -91,19 +91,38 @@ As we do with the rest of the buildings, by clicking the wall icon you will sele
 
 |    Name    |  HP  |Cost to Build | Build Time |Image|
 |:----------:|:----:|:------------:|:----------:|:----:|
-| Wood Wall  |  400 |       5w     | 12 seconds | [![Wood Wall Image](https://s29.postimg.org/rfprbisef/Wood.png)](https://postimg.org/image/5taquhttv/) |
-| Stone Wall |  800 |       5s     | 15 seconds |[![Stone Wall Image](https://s21.postimg.org/4mk9zgbif/muralla_escalada.png)](https://postimg.org/image/qyi2suamb/) |
-|Hard Stone Wall|  1300 |   8s     | 20 seconds | [![Hard Wall Image](https://s10.postimg.org/jyts700x5/Hard_Wall.png)](https://postimg.org/image/7k706o9et/) |
+| Wood Wall  |  400 |       5w     | 12 seconds | ![Wood Wall Image](a) |
+| Stone Wall |  800 |       5s     | 15 seconds | ![Stone Wall Image](a) |
+|Hard Stone Wall|  1300 |   8s     | 20 seconds | ![Hard Stone Wall Image](a) |
 
 
-####Obelisk:
+####Obelisk
+
 A building that increases the damage of the towers around it.
+
 |  HP  |Bonus Damage | Cost to Build | Build Time |Image|
 |:----:|:-----------:|:------------:|:----------:|:----:|
 |  500 |      5      |   300w 400g  | 10 seconds | ![Obelisk Image](a) |
 
+
 ####University
-Used in order to do all the avaiable investigations.
+
+Used in order to do all the avaiable [investigations](#investigations).
+
+####Archery
+
+Used to train all the archers avaiable.
+
+The player only can train the best [units](#units):
+
+|   Unit  | Training Cost|
+|:-------:|:------------:|
+| Champion|             |
+
+####Stable
+
+
+####How to upgrade a building
 
 
 
