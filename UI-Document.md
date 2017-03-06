@@ -7,7 +7,8 @@
  2. [End Game menu](#end-game-menu)
 3. [In-Game UI](#in-game-ui)
  1. [Top HUD](#top-hud)
- 1. [Down HUD](#down-hud)
+ 2. [Down HUD](#down-hud)
+ 3. [Some In-Game Info](#some-in-game-info)
 
 ## Introduction
 
@@ -46,13 +47,91 @@ When the player finishes the game, appears the score module. These module contai
 [Return to Index](#index)
 
 ## In-Game Menu
+![first view in-game](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/in-game_first_view.jpg?raw=true)
 
 [Return to Index](#index)
 
 ### Top HUD
+![top hud](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/top_hud.jpg?raw=true)
+
+The top hud contains:
+
+1. Resource info: the resources recolected.
+![resource info](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/top_hud-resouce_info.png?raw=true)
+
+2. Round/Time left: in original game shows the actual age in game, but we will change to the time remaining and round.
+![center](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/top_hud-center.jpg?raw=true)
+
+3. Menus in-game: only we will use two buttons, stop the game when the player interacts with these menus.
+![menus in-game](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/top_hud-menu.png?raw=true)
+ 
+ 1. Objectives: the first button, info of the actual game.
+![objectives](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/objectives.jpg?raw=true)
+ 2. Menu in-game: last button, provides some options.
+
+![menu in-game](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/menu_in-game.jpg?raw=true)
+  1. Quit Current Game.
+  2. Options: we can change some values.
+  3. Restart: restart the current game.
+  4. Cancel: return at the current game.
 
 [Return to Index](#index)
 
 ### Down HUD
+![down hud](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/down_hud.jpg?raw=true)
+The first square shows the actions which can do with an unit or structure and the biggest square shows the info of selection. Some examples:
+- Military unit selected:
+
+![military unit](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/military_unit.jpg?raw=true)
+
+- Structure selected: shows the upgrades and possible creations. When a structure is upgrading, it can't create a unit or select another upgrade for queue. We can queue a unit.
+
+![structure](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/structure.jpg?raw=true)
+
+-Unit creation:
+
+![structure unit creation](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/unit_creation.jpg?raw=true)
+
+-Upgrading:
+
+![structure upgrading](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/while_updrading.jpg?raw=true)
+
+The last square is the minimap, it can provide some info of the map.
+
+![minimap](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/down_hud-minimap.jpg?raw=true)
+
+The top left of minimap contains a button that activate or desactivate the description of some elements. It will show the resources of structures, units or upgrades.
+![turn on/of descritions](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/turn_on-of_descriptions.jpg?raw=true)
+
+![descritions](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/mini_description.jpg?raw=true)
+
+[Return to Index](#index)
+
+### Some In-Game Info
+- A non unit selection: appears a white line square at the selection with a green bar(shows life).
+
+![not unit selected](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/not_unit_selected.jpg?raw=true)
+
+- An unit selection: appears a white line circle at the selection with a green bar(shows life).
+
+![unit selected](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/unit_selected.jpg?raw=true)
+
+- Building: shows when the player can build or not.
+
+-Can build:
+
+![building avaible](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/building_avaible.jpg?raw=true)
+
+-Can't build: the structure is colored in red.
+
+![building unavaible](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/building_unavaible.jpg?raw=true)
+
+- Walls: shows where will build the wall. If the x and y distance is the same, the wall is diagonal.
+
+![wall constructuion](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/wall_construction.jpg?raw=true)
+
+- End Game: when the game finishes, the game pauses and the player can move around the map. At the top shows the instructions to the player for exit the game. "Game over. Click Menu, then Quit Current Game to exit."
+
+![end game](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/end_game.jpg?raw=true)
 
 [Return to Index](#index)
