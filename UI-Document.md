@@ -9,6 +9,9 @@
  1. [Top HUD](#top-hud)
  2. [Down HUD](#down-hud)
  3. [Some In-Game Info](#some-in-game-info)
+4. [Flow chart and workflows](#flow-chart-and-workflows)
+ 1. [UI Flow chart](#ui-flow-chart)
+ 2. [Workflows](#workflows)
 
 ## Introduction
 
@@ -37,6 +40,7 @@ The main menu contains the next elements:
 ![history](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/history.jpg?raw=true)
 - Info: the big flag is a button that provides access to some info about the team.
 ![info](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/info.jpg?raw=true)
+- Exit: Quit the application.
 
 [Return to Index](#index)
 
@@ -133,5 +137,30 @@ The top left of minimap contains a button that activate or desactivate the descr
 - End Game: when the game finishes, the game pauses and the player can move around the map. At the top shows the instructions to the player for exit the game. "Game over. Click Menu, then Quit Current Game to exit."
 
 ![end game](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/end_game.jpg?raw=true)
+
+[Return to Index](#index)
+
+## Flow chart and workflows
+
+### UI Flow chart
+The main loop of user interface.
+
+![flow chart](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/UI%20flow%20chart%20and%20workflows/UI%20Flow%20chart.png?raw=true)
+
+[Return to Index](#index)
+
+### Workflows
+
+#### Legend of workflows
+![legend workflows](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/UI%20flow%20chart%20and%20workflows/legend%20work%20flow.png?raw=true)
+
+#### Main Menu
+![main menu workflow](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/UI%20flow%20chart%20and%20workflows/Main%20Menu%20workflow.png?raw=true)
+
+#### Standard Game
+![standard game workflow](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/UI%20flow%20chart%20and%20workflows/Standard%20Game%20workflow.png?raw=true)
+
+#### HUD (In-Game)
+![HUD workflow](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/UI%20flow%20chart%20and%20workflows/HUD%20workflow.png?raw=true)
 
 [Return to Index](#index)
