@@ -31,15 +31,15 @@ The coulour red must be on this tower.
 #####Ice Tower
 Basically made of stone. This tower should pass on the feeling of cold.  
 The main coulour is white.
-![ITower]
+![ITower](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/Ice_Tower.png)
 
 #####Air Tower
 This tower can have stone and wood equally. Tower inspired on the chinese towers. Chinese roof pass on the feeling like if the tower are in harmony with the wind.
->fotos de la torre de aire
+![ATower](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/Air_Tower.png)
 
 #####Bombard towers
 The same style as the normal towers despite that on the shooting area there are canons.
->fotos de canons
+![Bombard](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/bombard.png)
 
 ***
 ###Walls
@@ -50,22 +50,21 @@ The size of the walls must be like 1.5/1(simple unit)
 
 #####Simple Wall
 Basically made of wood. Inspired on the wood fort building
->Fotos de la simple wall
+![WWall](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/Wood_Wall.png)
 
 #####Upgrade 1 wall
 Made of stone.
->Fotos de muralla upgrade
+![SWall](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/Stone_Wall.png)
 
 #####Upgrade 2 wall
 Same as the previous one but made of black stone.
->Fotos de muralla
+![BSWall](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/Black_Stone_Wall.png)
 
 ***
 ###Obelisk
 The obelisk is the "magical" building. It's mini tower that increases other buildings attributes. Like the range of fire, the damage...  
 A thin structure of stone that only takes one tile and 1,5/1(simple unit) of heith.
-
->foto de l'obelisk
+![Obelisk](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/Obelisk.png)
 
 ***
 ###Unit Building
@@ -75,23 +74,22 @@ The size must be 2.3/1(simple unit).
 
 #####Barracks
 On this building some infantry can be created. Some caracteristic zones as the combat zone.
->Fotos de barracks
+![Barracks](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/Barrack.png)
 
 #####Stable
 On this building some chivalry can be created. It must have an stable with horses on it
->Fotos de lestable
+![Stable](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/stable.png)
 
 ***
 ###Town Center
 The Town Center is where all the resources are kept and the building you have to protect.  
 Made of wood and stone.
->fotos del town center
+![TCenter](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/TownCenter.jpg)
 
 ###University
 The building where you can buy all the upgrades.  
 Made of stone.
-
->fotos de la universitat
+![University](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/university.png)
 
 #Art Of Resources
 
@@ -99,22 +97,22 @@ The resources are going to be the ones that the player need to build and upgrade
 
 #####Wood
 To get wood the villagers go to the main town to a forest.
->Foto del bosc
+![Wood](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/wood.png)
 
 
 #####Stone
 To get stone the villagers go to the main town to some rocks.
->Foto de pedra
+![Stone](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/stone.png)
 
 
 #####Food
 To get food the villagers go to the main town to a farm.
->Foto de la granja
+![Food](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/Food.png)
 
 
 #####Gold
 To get gold the villagers go to the main town to a gold mine
->Foto de la mina d'or
+![Gold](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/gold.png)
 
 
 #Art of the units
