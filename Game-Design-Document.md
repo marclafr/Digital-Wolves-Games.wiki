@@ -117,7 +117,10 @@ The player can train this non-mounted [units](#units):
 
 |   Unit  | Training Cost|
 |:-------:|:------------:|
-| Champion|       X      |
+| [Champion](#champion)| 60f 20g|
+| [Halberdier](#halberdier)| 35f 25w|
+| [Arbalest](#arbalest)| 25w 45g|
+| [Elite Skirmisher](#elite-skirmisher)| 25f 35w|
 
 ####Stable
 
@@ -127,7 +130,10 @@ The player can train this mounted [units](#units):
 
 |   Unit  | Training Cost|
 |:-------:|:------------:|
-| Hussar  |       X      |
+| [Hussar](#hussar)|  80f|
+| [Paladin](#paladin)| 60f 75g|
+| [Heavy Camel](#heavy-camel)| 55f 60g|
+| [Heavy Cavalry Archer](#heavy-cavalry-archer)| 40w 60g|
 
 ####How to upgrade a building
 
