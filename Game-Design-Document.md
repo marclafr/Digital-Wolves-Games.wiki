@@ -109,18 +109,25 @@ A building that increases the damage of the towers around it.
 
 Used in order to do all the avaiable [investigations](#investigations).
 
-####Archery
+####Training Camp
 
-Used to train all the archers avaiable.
+Used to train non-mounted units.
 
-The player only can train the best [units](#units):
+The player can train this non-mounted [units](#units):
 
 |   Unit  | Training Cost|
 |:-------:|:------------:|
-| Champion|             |
+| Champion|       X      |
 
 ####Stable
 
+Used to train mounted units.
+
+The player can train this mounted [units](#units):
+
+|   Unit  | Training Cost|
+|:-------:|:------------:|
+| Hussar  |       X      |
 
 ####How to upgrade a building
 
