@@ -89,13 +89,15 @@ On this building some infantry can be created. Some caracteristic zones as the c
 ![Barracks](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/Barrack.png)
 
 ####Stable
-On this building some chivalry can be created. It must have an stable with horses on it.  
+On this building some chivalry can be created. It must have an stable with horses on it.
+  
 ![Stable](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/stable.png)
 
 ***
 ###Town Center
 The Town Center is where all the resources are kept and the building you have to protect.  
 Made of wood and stone.  
+
 ![TCenter](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/TownCenter.jpg)
 
 ###University
@@ -116,6 +118,7 @@ To get wood the villagers go to the main town to a forest.
 
 ####Stone
 To get stone the villagers go to the main town to some rocks.  
+
 ![Stone](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/stone.png)
 
 
