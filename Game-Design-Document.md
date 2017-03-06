@@ -493,14 +493,18 @@ This unit has increased damage against buildings: +500.
 
 ###Resource management
 All 4 original resources from age are in the game (food, wood, gold and quarry).
+
 There will be an special isolated area where you can collect all of them with your resource buildings, this place will have infinite resorces, so you can't run off of them.
+
 There will be also some upgrades in order to collect resources faster, every time you upgrade a resource another villager will appear in that resource and your production will increase.
+
 There will be a forest, a farms, a gold mine and a quarry.
 
 [Return to Index](#index)
 
 ###Investigations
 Resources Upgrade x4 (one for each resource).
+
 Investigation: "Elemental" in order to investigate all other tower upgrades.
 When this is done you can investigate one for each elemntal upgrade: one for fire, another one for ice and the last one for air upgrades.
 
@@ -523,17 +527,17 @@ Terrain Tiles size: 96x47 pixels.
 
 ![Map with information](https://s15.postimg.org/vol0ifegb/map_info.jpg)
 
-- Resource zone: the player will be able to upgrade the buildings in order to improve the yield and get more resources in less time. There won't be any conflict. The university will be in that zone in order to upgrade different things.
+- **Resource zone**: the player will be able to upgrade the buildings in order to improve the yield and get more resources in less time. There won't be any conflict. The university will be in that zone in order to upgrade different things.
 
-- Apparition zone: The enemies will appear in this spot and follow the path to the gate.
+- **Apparition zone**: The enemies will appear in this spot and follow the path to the gate.
 
-- First zone: **Path**: In this zone, the player won't be able to edificate inside it, however he can build towers between them, with the adventadge that enemy units without range won't be able to destroy them.
+- **Path**: In this zone, the player won't be able to edificate inside it, however he can build towers between them, with the adventadge that enemy units without range won't be able to destroy them.
 
-- Second zone: **Open Zone**: In this zone, the player can build everything he want wherever he wants, from towers to walls. He can use those walls in order to make the enemy take a longer path than they should, but be careful! If the path is too long, some units may destroy the walls or the towers!
+- **Open Zone**: In this zone, the player can build everything he want wherever he wants, from towers to walls. He can use those walls in order to make the enemy take a longer path than they should, but be careful! If the path is too long, some units may destroy the walls or the towers!
 
-- Soldiers training zone: In those zones you can use your resorces to train some soldiers to fight the enemy.
+- **Soldiers training zone**: In those zones you can use your resorces to train some soldiers to fight the enemy.
 
-- City Wall Entrance: Your enemy objective and what you must defend! If they destroy this wall your city won't be able to survive and you will lose the game.
+- **City Wall Entrance**: Your enemy objective and what you must defend! If they destroy this wall your city won't be able to survive and you will lose the game.
 
 [Return to Index](#index)
 
