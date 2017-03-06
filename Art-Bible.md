@@ -122,23 +122,23 @@ All the units are specified on the GDD:Units section, here is only to explain th
 ###Infantry
 Infantry are the mele units. It goes from militia to spearman and two-handed swordman.  
 Are tanky units so they are strong with some iron armor, like helmets.
->infantry foto
+![Infantry](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/infantry.png)
 
 ###Archers
 Archers ar the ranged units. Are weak than the infantry so they must look thiner and with less armor.  
->archers foto
+![Archers](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/archers.png)
 
 
 ###Cavalry
 Cavalry are the fastest units. 
->cavalry foto
+![Cavalry](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/cavalry.png)
 
 ###Siege
 Perfect to take down walls fast.
->siege foto
+![Siege](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/siege.png)
 
 #UI_menu
->foto del menu
+![Menu](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/main_menu.jpg)
 
 It will have some interactive bottons:
 * Single Player option: To start game
@@ -148,7 +148,7 @@ It will have some interactive bottons:
 
 
 #UI_ingame
->Foto de la ui_Ingame
+![UIingame](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/age-of-empires-ii-19.jpg)
 
 During gameplay, some elements will display information and other where the player can interact
 Information:  
