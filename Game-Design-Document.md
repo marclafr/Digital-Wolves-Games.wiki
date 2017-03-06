@@ -76,12 +76,23 @@ On the other hand, the Bombard Towers and its upgrades are more expensive and ta
 | Fire Tower | 1500 |   20   |      1      |  8  |   100g 100s  |      -     | ![Fire Tower Image](a) |
 | Ice Tower  | 1500 |15 (+10% speed reduction)|1|8|   100g 150s  |      -     | ![Ice Tower Image](a) |
 | Air Tower  | 1250 |   12   |      0.5    |  10 |   150g 100s  |      -     | ![Air Tower Image](a) |
-|Bombard Tower|1000|15 (+5 splash)|   2   |  7  | 50w 50g 150s | 12 seconds | ![Bombard Image](a) |
-|Fire Bombard Tower|1500|17 (+7 splash)|   2   |  7  |   150g 125s  |      -     | ![Fire Bombard Image](a) |
-|Ice Bombard Tower|1500|18 (+5% speed reduction splash)|2|7|150g 175s|      -     | ![Ice Bombard Image](a) |
-|Air Bombard Tower|1250|15 (+5 splash)|   1   |  9  |   200g 125s  |      -     | ![Air Bombard Image](a) |
+|Bombard Tower|1000|20 (+5 splash)|   2   |  7  | 50w 50g 150s | 12 seconds | ![Bombard Image](a) |
+|Fire Bombard Tower|1500|23 (+7 splash)|   2   |  7  |   150g 125s  |      -     | ![Fire Bombard Image](a) |
+|Ice Bombard Tower|1500|20 (+5dmg and +5% speed reduction splash)|2|7|150g 175s|      -     | ![Ice Bombard Image](a) |
+|Air Bombard Tower|1250|20 (+5 splash)|   1   |  9  |   200g 125s  |      -     | ![Air Bombard Image](a) |
 
 (*)f = food. w = wood. g = gold. s = stone.
+
+####Walls
+
+Walls construction work a bit different from regular buildings.
+
+|    Name    |  HP  |Cost to Build | Build Time |Image|
+|:----------:|:----:|:------------:|:----------:|:----:|
+| Wood Wall  |  400 |       5w     | 12 seconds | ![Wood Wall Image](a) |
+| Stone Wall |  800 |       5s     | 15 seconds | ![Stone Wall Image](a) |
+|Hard Stone Wall|  1300 |   8s     | 20 seconds | ![Hard Stone Wall Image](a) |
+
 
 [Return to Index](#index)
 
