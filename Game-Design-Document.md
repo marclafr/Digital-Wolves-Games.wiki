@@ -91,9 +91,9 @@ As we do with the rest of the buildings, by clicking the wall icon you will sele
 
 |    Name    |  HP  |Cost to Build | Build Time |Image|
 |:----------:|:----:|:------------:|:----------:|:----:|
-| Wood Wall  |  400 |       5w     | 12 seconds | ![Wood Wall Image](a) |
-| Stone Wall |  800 |       5s     | 15 seconds | ![Stone Wall Image](a) |
-|Hard Stone Wall|  1300 |   8s     | 20 seconds | ![Hard Stone Wall Image](a) |
+| Wood Wall  |  400 |       5w     | 12 seconds | ![Wood Wall Image](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/GDD/Wall1.PNG) |
+| Stone Wall |  800 |       5s     | 15 seconds | ![Stone Wall Image](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/GDD/Wall2.PNG) |
+|Hard Stone Wall|  1300 |   8s     | 20 seconds | ![Hard Stone Wall Image](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/GDD/Wall3.PNG) |
 
 
 ####Obelisk
