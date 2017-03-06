@@ -12,7 +12,7 @@
  4.   [Investigations](#investigations)
 5. [Map](#map)
  1.   [Minimap](#minimap)
-6. [Activity Loops Flow Chart](#Activity-Loops-Flow-Chart)
+6. [Activity Loops Flow Chart](#activity-loops-flow-chart)
 7. [Gameplay phases](#gameplay-phases)
 8. [Controls](#controls)
 
