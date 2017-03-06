@@ -13,7 +13,7 @@ We now will mention some ideas that will include our game:
 
 # UML
 
-![UML](https://ibb.co/c1uOka)
+![UML](https://s2.postimg.org/y7fruavnd/uml_codigo.png)
 
 # **Code Style**
 
