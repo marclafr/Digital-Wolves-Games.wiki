@@ -28,16 +28,16 @@ Basically made of stone. This tower must look like a tower that shoots fire.
 The coulour red must be on this tower.  
 ![FTower](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/Fire_Tower.png)
 
-#####Ice Tower
+####Ice Tower
 Basically made of stone. This tower should pass on the feeling of cold.  
 The main coulour is white.  
 ![ITower](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/Ice_Tower.png)
 
-#####Air Tower
+####Air Tower
 This tower can have stone and wood equally. Tower inspired on the chinese towers. Chinese roof pass on the feeling like if the tower are in harmony with the wind.  
 ![ATower](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/Air_Tower.png)
 
-#####Bombard towers
+####Bombard towers
 The same style as the normal towers despite that on the shooting area there are canons.  
 ![Bombard](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/bombard.png)
 
@@ -48,15 +48,15 @@ The main material is wood, and on the heavy ones stone. Their main objective is 
 The wall have two structures, the wall and the edge of the wall which is like a mini tower.  
 The size of the walls must be like 1.5/1(simple unit) 
 
-#####Simple Wall
+####Simple Wall
 Basically made of wood. Inspired on the wood fort building  
 ![WWall](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/Wood_Wall.png)
 
-#####Upgrade 1 wall
+####Upgrade 1 wall
 Made of stone.  
 ![SWall](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/Stone_Wall.png)
 
-#####Upgrade 2 wall
+####Upgrade 2 wall
 Same as the previous one but made of black stone.  
 ![BSWall](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/Black_Stone_Wall.png)
 
@@ -72,11 +72,11 @@ There are two types of Units Buildings. One is the Barrack and the other the Sta
 The idea is to make the most caracteristic symbols on each building.  
 The size must be 2.3/1(simple unit).
 
-#####Barracks
+####Barracks
 On this building some infantry can be created. Some caracteristic zones as the combat zone.  
 ![Barracks](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/Barrack.png)
 
-#####Stable
+####Stable
 On this building some chivalry can be created. It must have an stable with horses on it.  
 ![Stable](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/stable.png)
 
@@ -95,22 +95,22 @@ Made of stone.
 
 The resources are going to be the ones that the player need to build and upgrade. There are 4 types of them(food, wood, gold and quarry). There will be an special isolated area where you can collect all of them with your resource buildings, this place will have infinite resorces, so you can't run off of them.
 
-#####Wood
+####Wood
 To get wood the villagers go to the main town to a forest.  
 ![Wood](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/wood.png)
 
 
-#####Stone
+####Stone
 To get stone the villagers go to the main town to some rocks.  
 ![Stone](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/stone.png)
 
 
-#####Food
+####Food
 To get food the villagers go to the main town to a farm.  
 ![Food](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/Food.png)
 
 
-#####Gold
+####Gold
 To get gold the villagers go to the main town to a gold mine.  
 ![Gold](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/gold.png)
 
