@@ -9,6 +9,7 @@ There are going to be 3 main terrains for the map:
 ![image](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/grass_sand.jpg>)
 
 ####Water
+
 ![water](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/water.png)
 
 The combination of those terrains will be tiles with half of one terrain, half the other terrain.
