@@ -15,6 +15,7 @@ There are going to be 3 main terrains for the map:
 The combination of those terrains will be tiles with half of one terrain, half the other terrain.
 Foto de la combinació
 Water is going to be visual infromation for no walkable tiles.  
+
 ![image](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/grass_sand_water.jpg)
 
 #Art of the buildings
