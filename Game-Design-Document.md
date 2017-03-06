@@ -91,9 +91,9 @@ As we do with the rest of the buildings, by clicking the wall icon you will sele
 
 |    Name    |  HP  |Cost to Build | Build Time |Image|
 |:----------:|:----:|:------------:|:----------:|:----:|
-| Wood Wall  |  400 |       5w     | 12 seconds | ![Wood Wall Image](a) |
-| Stone Wall |  800 |       5s     | 15 seconds | ![Stone Wall Image](a) |
-|Hard Stone Wall|  1300 |   8s     | 20 seconds | ![Hard Stone Wall Image](a) |
+| Wood Wall  |  400 |       5w     | 12 seconds | [![Wood Wall Image](https://s29.postimg.org/rfprbisef/Wood.png)](https://postimg.org/image/5taquhttv/) |
+| Stone Wall |  800 |       5s     | 15 seconds |[![Stone Wall Image](https://s21.postimg.org/4mk9zgbif/muralla_escalada.png)](https://postimg.org/image/qyi2suamb/) |
+|Hard Stone Wall|  1300 |   8s     | 20 seconds | [![Hard Wall Image](https://s10.postimg.org/jyts700x5/Hard_Wall.png)](https://postimg.org/image/7k706o9et/) |
 
 
 ####Obelisk:
