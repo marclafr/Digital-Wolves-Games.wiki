@@ -55,7 +55,7 @@ In this part we explain the different buildings, what each of them do, its costs
 
 ####How to build
 
-In the bottom zone there are the images of all available  buildings you can build, by clicking any of them (only possible if you have enough resources to build it) and dragging the mouse into the map, a image of the build will appear in the position you are about to build (position of the mouse). If it is shown like it was already build, it means you can build it in that position, if it appears with a red color like the following image, it means you can't build it in that position.
+In the bottom zone there are the images of all available  buildings you can build, by clicking any of them (only possible if you have enough resources to build it) and moving the mouse into the map, a image of the build will appear in the position you are about to build (position of the mouse). If it is shown like it was already build, it means you can build it in that position, if it appears with a red color like the following image, it means you can't build it in that position.
 
 ![Can't build Img](https://s7.postimg.org/4k4pznqyj/Cantbuildimg.png)
 
@@ -75,7 +75,7 @@ On the other hand, the Bombard Towers and its upgrades are more expensive and ta
 | Tower      | 1000 |   12   |      1      |  8  |   50w 125s   |  7 seconds | ![Tower Image](a) |
 | Fire Tower | 1500 |   20   |      1      |  8  |   100g 100s  |      -     | ![Fire Tower Image](a) |
 | Ice Tower  | 1500 |15 (+10% speed reduction)|1|8|   100g 150s  |      -     | ![Ice Tower Image](a) |
-| Air Tower  | 1250 |   12   |      0.5    |  10 |   150g 100s  |      -     | ![Air Tower Image](a) |
+| Air Tower  | 1250 |   12   |      0.5    |  10 |   150g 100s  |      -     | ![Air Tower Image](https://s28.postimg.org/b4aoa45st/Tower_Air.png) |
 |Bombard Tower|1000|20 (+5 splash)|   2   |  7  | 50w 50g 150s | 12 seconds | ![Bombard Image](a) |
 |Fire Bombard Tower|1500|23 (+7 splash)|   2   |  7  |   150g 125s  |      -     | ![Fire Bombard Image](a) |
 |Ice Bombard Tower|1500|20 (+5dmg and +5% speed reduction splash)|2|7|150g 175s|      -     | ![Ice Bombard Image](a) |
@@ -87,11 +87,24 @@ On the other hand, the Bombard Towers and its upgrades are more expensive and ta
 
 Walls construction work a bit different from regular buildings.
 
+As we do with the rest of the buildings, by clicking the wall icon you will select them. When a Wall is selected, you can click an unconstructed place of the map and drag the mouse to another place of the map to build the Walls across that zone. If you run out of resources while dragging the mouse, the walls that you can’t build will show in red instead of showing in their colour.
+
 |    Name    |  HP  |Cost to Build | Build Time |Image|
 |:----------:|:----:|:------------:|:----------:|:----:|
 | Wood Wall  |  400 |       5w     | 12 seconds | ![Wood Wall Image](a) |
 | Stone Wall |  800 |       5s     | 15 seconds | ![Stone Wall Image](a) |
 |Hard Stone Wall|  1300 |   8s     | 20 seconds | ![Hard Stone Wall Image](a) |
+
+
+####Obelisk:
+A building that increases the damage of the towers around it.
+|  HP  |Bonus Damage | Cost to Build | Build Time |Image|
+|:----:|:-----------:|:------------:|:----------:|:----:|
+|  500 |      5      |   300w 400g  | 10 seconds | ![Obelisk Image](a) |
+
+####University
+Used in order to do all the avaiable investigations.
+
 
 
 [Return to Index](#index)
