@@ -51,6 +51,40 @@ The time has passed, your camp has grown enough to disconcert the other civiliza
 
 ###Buildings
 
+In this part we explain the different buildings, what each of them do, its costs, and other important information.
+
+####How to build
+
+In the bottom zone there are the images of all available  buildings you can build, by clicking any of them (only possible if you have enough resources to build it) and dragging the mouse into the map, a image of the build will appear in the position you are about to build (position of the mouse). If it is shown like it was already build, it means you can build it in that position, if it appears with a red color like the following image, it means you can't build it in that position.
+
+![Can't build Img](https://s7.postimg.org/4k4pznqyj/Cantbuildimg.png)
+
+In case you are able to build in that place, by left clicking with the mouse it will start building, after some time the edification will be completed.
+
+####Towers
+
+The main buildings in order to defend your city. You can build 2  base towers: Tower and Bombard Tower.
+
+The Towers and its upgrades are faster to build and less expensive, but only attack one objective.
+
+On the other hand, the Bombard Towers and its upgrades are more expensive and take a bit longer to build, however, when they attack someone they do splash damage to the units around them (they attack 5 tiles around their objective, top/bottom/left/right tiles).
+
+f = food.
+w = wood.
+g = gold.
+s = stone.
+
+|    Name    |  HP  | Attack | Rate Of Fire|Range|Cost to Build | Build Time |Image|
+|:----------:|:----:|:------:|:-----------:|:---:|:------------:|:----------:|:----:|
+| Tower      | 1000 |   12   |      1      |  8  |   50w 125s   |  7 seconds | ![Tower Image](a) |
+| Fire Tower | 1500 |   20   |      1      |  8  |   100g 100s  |      -     | ![Fire Tower Image](a) |
+| Ice Tower  | 1500 |15 (+10% speed reduction)|1|8|   100g 150s  |      -     | ![Ice Tower Image](a) |
+| Air Tower  | 1250 |   12   |      0.5    |  10 |   150g 100s  |      -     | ![Air Tower Image](a) |
+|Bombard Tower|1000|15 (+5 splash)|   2   |  7  | 50w 50g 150s | 12 seconds | ![Bombard Image](a) |
+|Fire Bombard Tower|1500|17 (+7 splash)|   2   |  7  |   150g 125s  |      -     | ![Fire Bombard Image](a) |
+|Ice Bombard Tower|1500|18 (+5% speed reduction splash)|2|7|150g 175s|      -     | ![Ice Bombard Image](a) |
+|Air Bombard Tower|1250|15 (+5 splash)|   1   |  9  |   200g 125s  |      -     | ![Air Bombard Image](a) |
+
 [Return to Index](#index)
 
 ###Units
