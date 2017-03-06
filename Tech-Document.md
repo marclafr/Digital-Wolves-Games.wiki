@@ -67,7 +67,8 @@ Our minimum specifications will be the hardwere of our university laptops.
 
 To improve our game we will use Dr.Memory. To clean up all memory leaks.
 
-Also we will use some program to measure the function timings... We will use like a guide to control and distribute time on functions.
+Also we will use a function that we create to measure the function timings. We will stimated a time for the functions, at last if the time is above frome the expected we will optimize the function.  
+We will use like a guide to organize and distribute time on functions.
 
 # **Branching policy**
 
@@ -82,5 +83,7 @@ We will not use branches at least during productiond and alpha phases. But if is
 
 # **Delivery method**
 
+We use the VisualStudio 2015 to do this project. We got all sprites on png format, and we extract by XML to the code.
+We wil upload the releases on our github repository project every time that we get some new mechanics.
 
 [Return to Start](#game-concept)
