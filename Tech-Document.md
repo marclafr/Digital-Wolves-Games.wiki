@@ -12,7 +12,8 @@ We now will mention some ideas that will include our game:
 - Upgrade of towers, resouces and even units.
 
 # UML
-![UML](https://gyazo.com/81fee72a036cb6e67cd6b6f6cbb083a5)
+
+![UML](https://ibb.co/c1uOka)
 
 # **Code Style**
 
