@@ -13,32 +13,32 @@ There are going to be 3 main terrains for the map:
 
 The combination of those terrains will be tiles with half of one terrain, half the other terrain.
 Foto de la combinació
-Water is going to be visual infromation for no walkable tiles.
+Water is going to be visual infromation for no walkable tiles.  
 ![image](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/grass_sand_water.jpg)
 
 #Art of the buildings
 ###Towers
 Towers are the core of the game. They are designed to shoot the enemy as soon as they walk into their range. Towers are made of wood and stone, depending on their upgrade level. The idea is to make the towers as similar as they looked on the medieval age. The size of those must look like are 3 times bigger than a simple unit. Every tower can have 3 upgrades. Upgrades must look stronger than the previous one.
 #####Simple tower
-Basically made of wood
+Basically made of wood  
 ![Tower](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/Wood_Tower.png)
 
 #####Fire Tower
 Basically made of stone. This tower must look like a tower that shoots fire.  
-The coulour red must be on this tower.
+The coulour red must be on this tower.  
 ![FTower](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/Fire_Tower.png)
 
 #####Ice Tower
 Basically made of stone. This tower should pass on the feeling of cold.  
-The main coulour is white.
+The main coulour is white.  
 ![ITower](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/Ice_Tower.png)
 
 #####Air Tower
-This tower can have stone and wood equally. Tower inspired on the chinese towers. Chinese roof pass on the feeling like if the tower are in harmony with the wind.
+This tower can have stone and wood equally. Tower inspired on the chinese towers. Chinese roof pass on the feeling like if the tower are in harmony with the wind.  
 ![ATower](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/Air_Tower.png)
 
 #####Bombard towers
-The same style as the normal towers despite that on the shooting area there are canons.
+The same style as the normal towers despite that on the shooting area there are canons.  
 ![Bombard](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/bombard.png)
 
 ***
@@ -49,21 +49,21 @@ The wall have two structures, the wall and the edge of the wall which is like a 
 The size of the walls must be like 1.5/1(simple unit) 
 
 #####Simple Wall
-Basically made of wood. Inspired on the wood fort building
+Basically made of wood. Inspired on the wood fort building  
 ![WWall](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/Wood_Wall.png)
 
 #####Upgrade 1 wall
-Made of stone.
+Made of stone.  
 ![SWall](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/Stone_Wall.png)
 
 #####Upgrade 2 wall
-Same as the previous one but made of black stone.
+Same as the previous one but made of black stone.  
 ![BSWall](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/Black_Stone_Wall.png)
 
 ***
 ###Obelisk
 The obelisk is the "magical" building. It's mini tower that increases other buildings attributes. Like the range of fire, the damage...  
-A thin structure of stone that only takes one tile and 1,5/1(simple unit) of heith.
+A thin structure of stone that only takes one tile and 1,5/1(simple unit) of heith.  
 ![Obelisk](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/Obelisk.png)
 
 ***
@@ -73,22 +73,22 @@ The idea is to make the most caracteristic symbols on each building.
 The size must be 2.3/1(simple unit).
 
 #####Barracks
-On this building some infantry can be created. Some caracteristic zones as the combat zone.
+On this building some infantry can be created. Some caracteristic zones as the combat zone.  
 ![Barracks](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/Barrack.png)
 
 #####Stable
-On this building some chivalry can be created. It must have an stable with horses on it
+On this building some chivalry can be created. It must have an stable with horses on it.  
 ![Stable](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/stable.png)
 
 ***
 ###Town Center
 The Town Center is where all the resources are kept and the building you have to protect.  
-Made of wood and stone.
+Made of wood and stone.  
 ![TCenter](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/TownCenter.jpg)
 
 ###University
 The building where you can buy all the upgrades.  
-Made of stone.
+Made of stone.  
 ![University](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/university.png)
 
 #Art Of Resources
@@ -96,22 +96,22 @@ Made of stone.
 The resources are going to be the ones that the player need to build and upgrade. There are 4 types of them(food, wood, gold and quarry). There will be an special isolated area where you can collect all of them with your resource buildings, this place will have infinite resorces, so you can't run off of them.
 
 #####Wood
-To get wood the villagers go to the main town to a forest.
+To get wood the villagers go to the main town to a forest.  
 ![Wood](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/wood.png)
 
 
 #####Stone
-To get stone the villagers go to the main town to some rocks.
+To get stone the villagers go to the main town to some rocks.  
 ![Stone](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/stone.png)
 
 
 #####Food
-To get food the villagers go to the main town to a farm.
+To get food the villagers go to the main town to a farm.  
 ![Food](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/Food.png)
 
 
 #####Gold
-To get gold the villagers go to the main town to a gold mine
+To get gold the villagers go to the main town to a gold mine.  
 ![Gold](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/gold.png)
 
 
@@ -121,20 +121,20 @@ All the units are specified on the GDD:Units section, here is only to explain th
 
 ###Infantry
 Infantry are the mele units. It goes from militia to spearman and two-handed swordman.  
-Are tanky units so they are strong with some iron armor, like helmets.
+Are tanky units so they are strong with some iron armor, like helmets.  
 ![Infantry](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/infantry.png)
 
 ###Archers
-Archers ar the ranged units. Are weak than the infantry so they must look thiner and with less armor.  
+Archers ar the ranged units. Are weak than the infantry so they must look thiner and with less armor.   
 ![Archers](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/archers.png)
 
 
 ###Cavalry
-Cavalry are the fastest units. 
+Cavalry are the fastest units.   
 ![Cavalry](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/cavalry.png)
 
 ###Siege
-Perfect to take down walls fast.
+Perfect to take down walls fast.  
 ![Siege](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/siege.png)
 
 #UI_menu
