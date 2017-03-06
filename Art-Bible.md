@@ -21,17 +21,17 @@ Water is going to be visual infromation for no walkable tiles.
 Towers are the core of the game. They are designed to shoot the enemy as soon as they walk into their range. Towers are made of wood and stone, depending on their upgrade level. The idea is to make the towers as similar as they looked on the medieval age. The size of those must look like are 3 times bigger than a simple unit. Every tower can have 3 upgrades. Upgrades must look stronger than the previous one.
 #####Simple tower
 Basically made of wood
->fotos de la torre simple (wood)
+![Tower](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/Wood_Tower.png)
 
 #####Fire Tower
 Basically made of stone. This tower must look like a tower that shoots fire.  
 The coulour red must be on this tower.
->fotos de la torre de foc
+![FTower](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/Fire_Tower.png)
 
 #####Ice Tower
 Basically made of stone. This tower should pass on the feeling of cold.  
 The main coulour is white.
->fotos de torre de gel
+![ITower]
 
 #####Air Tower
 This tower can have stone and wood equally. Tower inspired on the chinese towers. Chinese roof pass on the feeling like if the tower are in harmony with the wind.
