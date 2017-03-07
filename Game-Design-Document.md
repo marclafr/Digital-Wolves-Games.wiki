@@ -503,7 +503,25 @@ There will be a forest, a farms, a gold mine and a quarry.
 [Return to Index](#index)
 
 ###Investigations
-Resources Upgrade x4 (one for each resource).
+
+Infinite resources upgrades!!
+You can upgrade each resource infinite times in each building that stores those.
+Each upgrade adds a new villager into the map to collect this resource (this villager can't be changed in another resource) and each time you upgrade, the next one will cost more resources.
+
+|Resource level | Upgrade Cost | 
+|:-------------:|:------------:|
+|      1        |     300f     |
+|      2        |     500f     |
+|      3        |     750f     |
+|      4        |    1000f     |
+|      5        |    1300f     |
+|      6        |    1600f     |
+|      7        |    1900f     |
+|      8        |    2400f     |
+|      9        |    2900f     |
+|     10        |    3500f     |
+|     11        |    4000f     |
+|     11+    |4000f (+ 500f/each level)|
 
 Investigation: "Elemental" in order to investigate all other tower upgrades.
 When this is done you can investigate one for each elemntal upgrade: one for fire, another one for ice and the last one for air upgrades.
