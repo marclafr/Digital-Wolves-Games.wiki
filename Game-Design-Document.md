@@ -511,6 +511,8 @@ When this is done you can investigate one for each elemntal upgrade: one for fir
 3 investigations for each type: Infantry, Archers and Cavalry.
 One to unlock them, one to upgrade their attack, and another one to upgrade their defense.
 
+![](https://github.com/marcsamper/Project-QA-Image/blob/master/3.PNG)
+
 [Return to Index](#index)
 
 ##Map
