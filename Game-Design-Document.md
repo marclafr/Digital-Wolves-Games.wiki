@@ -553,8 +553,9 @@ There will be a minimap in order to move in the map in an easier way.
 
 ##Gameplay phases
 Waves: 
-The game will start once the player clicked a button, after this, the player will start collecting resources and the first wave will appear.
-![Start Button Img](website)
+The game will start once the player clicked the following button, after this, the player will start collecting resources and the first wave will appear.
+
+![Start Button Img](https://s18.postimg.org/rmy1ufj61/Battle_Button.png)
 
 Once a wave is cleared you have 25 seconds until the next one appears, however, if you want to get a good score, you can make the next wave appear inmediatly by clicking the button. There is no limit in the number of waves you can face at the same time, so be careful!
 
