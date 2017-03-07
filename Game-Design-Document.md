@@ -494,7 +494,7 @@ This unit has increased damage against buildings: +500.
 ###Resource management
 All 4 original resources from age are in the game (food, wood, gold and quarry).
 
-There will be an special isolated area where you can collect all of them with your resource buildings, each resource will have a building, this place will have infinite resorces, so you can't run off of them.
+There will be an special isolated area where you can collect all of them with your resource buildings, each resource will have a building, this place will have infinite resorces, so you can't run off of them. Every resource building will have one villager.
 
 There will be also some upgrades in order to collect resources faster, every time you upgrade a resource building another villager will appear in that resource and your production will increase. The villagers will have a linear path from the resource to the resource building.
 
@@ -530,7 +530,7 @@ When this is done you can investigate one for each elemntal upgrade: one for fir
 3 investigations for each type: Infantry, Archers and Cavalry.
 One to unlock them, one to upgrade their attack, and another one to upgrade their defense.
 
-![](https://github.com/marcsamper/Project-QA-Image/blob/master/3.PNG)
+![](https://github.com/marcsamper/Project-QA-Image/blob/master/34.PNG)
 
 [Return to Index](#index)
 
