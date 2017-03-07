@@ -538,7 +538,7 @@ One to unlock them, one to upgrade their attack, and another one to upgrade thei
 | Attack Cavalry++ |     300g     | All Cavalry units attack +7   |30s |
 |Defense Cavalry++ |     300g     | All Cavalry units armor +4   |25s |
 | Train Infantry   |     100g     | Allows to train Infantry units |15s |
-| Attack Infantry  |     300g     | All Infantry units attack +6   |30s |
+| Attack Infantry++|     300g     | All Infantry units attack +6   |30s |
 |Defense Infantry++|     300g     | All Infantry units armor +4   |25s |
 | Train Archers    |     150g     | Allows to train Archers units |15s |
 | Attack Archers++ |     300g     | All Archers units attack +5   |30s |
