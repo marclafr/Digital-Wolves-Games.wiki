@@ -575,11 +575,11 @@ After wave 10: Enemy resources by wave = 10 + 5 * Wave_Number. (and new enemies 
 - right click: is used to move selected units, chose targets and to change spawn destination of buildings that produce units.
 
 
--Alternate through towers(Q)  
--Training Camp(W)  
--University(E)  
--SawMill(A)  
--Farm(S)  
--Quarry(D)  
+- Alternate through towers(Q)  
+- Training Camp(W)  
+- University(E)  
+- SawMill(A)  
+- Farm(S)  
+- Quarry(D)  
 
 [Return to Index](#index)
