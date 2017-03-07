@@ -557,7 +557,7 @@ One to unlock them, one to upgrade their attack, and another one to upgrade thei
 
 ###Map Specifications
 
-Map dimensions: -x- (- x - pixels).
+Map dimensions: 120 x 120 (11520 x 5640 pixels).
 
 Terrain Tileset: -.
 
