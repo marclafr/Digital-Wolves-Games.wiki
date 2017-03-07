@@ -577,8 +577,8 @@ After wave 10: Enemy resources by wave = 10 + 5 * Wave_Number. (and new enemies 
 - Alternate through towers (Q)
 - Training Camp (W)  
 - University (E)  
-- SawMill (A)  
-- Farm (S)  
-- Quarry (D)  
+- Mill (A)  
+- Lumber Camp (S)  
+- Mining Camp (D)  
 
 [Return to Index](#index)
