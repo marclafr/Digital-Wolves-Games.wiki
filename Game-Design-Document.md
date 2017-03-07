@@ -532,6 +532,23 @@ One to unlock them, one to upgrade their attack, and another one to upgrade thei
 
 ![](https://github.com/marcsamper/Project-QA-Image/blob/master/34.PNG)
 
+|  Investigation   |     Cost     | Usage|Time to complete|
+|:----------------:|:------------:|:----:|:------:|
+|  Train Cavalry   |     150g     | Allows to train Cavalry units | 15s |
+| Attack Cavalry++ |     300g     | All Cavalry units attack +7   |30s |
+|Defense Cavalry++ |     300g     | All Cavalry units armor +4   |25s |
+| Train Infantry   |     100g     | Allows to train Infantry units |15s |
+| Attack Infantry  |     300g     | All Infantry units attack +6   |30s |
+|Defense Infantry++|     300g     | All Infantry units armor +4   |25s |
+| Train Archers    |     150g     | Allows to train Archers units |15s |
+| Attack Archers++ |     300g     | All Archers units attack +5   |30s |
+|Defense Archers++ |     300g     | All Archers units armor +3   |25s |
+|Elemental |     100g     | Allows to investigate *Fire Towers*, *Ice Towers* and *Air Towers*   |10s |
+|Fire Towers|     200g     | Allows to upgrade Towers to Fire Towers   |10s |
+|Ice Towers|     250g     | Allows to upgrade Towers to Ice Towers   |10s |
+|Air Towers |     300g     | Allows to upgrade Towers to Air Towers  |10s |
+
+
 [Return to Index](#index)
 
 ##Map
