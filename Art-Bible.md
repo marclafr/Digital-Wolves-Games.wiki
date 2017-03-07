@@ -83,7 +83,7 @@ There are two types of Units Buildings. One is the Barrack and the other the Sta
 The idea is to make the most caracteristic symbols on each building.  
 The size must be 2.3/1(simple unit).
 
-####Barracks
+####Training camp
 On this building some infantry can be created. Some caracteristic zones as the combat zone. 
  
 ![Barracks](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Art_bible/Barrack.png)
