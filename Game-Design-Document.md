@@ -496,7 +496,7 @@ All 4 original resources from age are in the game (food, wood, gold and quarry).
 
 There will be an special isolated area where you can collect all of them with your resource buildings, each resource will have a building, this place will have infinite resorces, so you can't run off of them.
 
-There will be also some upgrades in order to collect resources faster, every time you upgrade a resource building another villager will appear in that resource and your production will increase. The villagers will have an linear path from the resource and the resource building.
+There will be also some upgrades in order to collect resources faster, every time you upgrade a resource building another villager will appear in that resource and your production will increase. The villagers will have a linear path from the resource to the resource building.
 
 The resources will be a forest, a farm, a gold mine and a quarry.
 The resources buildings will be a mill, a lumber camp and a mining camp.
