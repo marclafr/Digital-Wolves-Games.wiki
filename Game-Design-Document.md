@@ -630,6 +630,6 @@ In order to make the player play more than once and make them feel that they are
 - Completed wave 50.
 - Complete all the investigations in one game.
 - Win the game without completing any investigation.
-- Get 50000 gold in one game.
+- Get 50.000 gold in one game.
 
 [Return to Index](#index)
