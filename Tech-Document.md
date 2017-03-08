@@ -106,7 +106,7 @@ We will not use branches at least during productiond and alpha phases. But if is
 
 # **Delivery method**
 
-We use the VisualStudio 2015 to do this project. We got all sprites on png format, and we extract by XML to the code. The audio will be .wav format. We will got a .txt document with introduction and instructions. 
+We use the VisualStudio 2015 to do this project. We got all sprites on png format, and we extract by XML to the code. The audio will be .wav format (except background music that will be .ogg). We will got a .txt document with introduction and instructions. 
 We wil upload the releases on our github repository project every time that we get some new mechanics.
 
 [Return to Start](#game-concept)
