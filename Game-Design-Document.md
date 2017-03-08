@@ -15,6 +15,7 @@
 6. [Activity Loops Flow Chart](#activity-loops-flow-chart)
 7. [Gameplay phases](#gameplay-phases)
 8. [Controls](#controls)
+9. [Trophies](#trophies)
 
 
 ##Overview
@@ -616,5 +617,19 @@ After wave 10: Enemy resources by wave = 10 + 5 * Wave_Number. (and new enemies 
 - Mill (A)  
 - Lumber Camp (S)  
 - Mining Camp (D)  
+
+[Return to Index](#index)
+
+##Trophies
+
+In order to make the player play more than once and make them feel that they are getting better and better in the game we will add some trophies to collect:
+
+- Win the game once.
+- Gate untouched.
+- Completed wave 30.
+- Completed wave 50.
+- Complete all the investigations in one game.
+- Win the game without completing any investigation.
+- Get 50000 gold in one game.
 
 [Return to Index](#index)
