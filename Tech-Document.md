@@ -65,7 +65,7 @@ Our minimum specifications will be the hardwere of our university laptops.
 
 # **Performance budgets**
 
-To improve our game we will use Dr.Memory. To clean up all memory leaks.
+To improve our game we will use **Dr.Memory**. To clean up all memory leaks.
 
 Also we will use a function that we create to measure the function timings. We will stimated a time for the functions, at last if the time is above frome the expected we will optimize the function.  
 We will use like a guide to organize and distribute time on functions.
@@ -78,15 +78,17 @@ We will not use branches at least during productiond and alpha phases. But if is
 
 **Concept discovery**
 - Idea of the game
-- Organization
 - Sprite extraction
 - Mechanics
+- General analysis
+- GDD
+- UI Document, Art Bible, Audio Bible, Tech Document, QA Plan, Production Plan
 
 **Release 0.5V Vertical Slice (07/04/2017)**
 - Entity manager system
 - Print of the map
-- One resouce
-- One enemy
+- One resouce without upgrades
+- One enemy (Type)
 - Worker/s
 - Construction of towers
 - The town hall
