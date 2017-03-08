@@ -76,10 +76,31 @@ We will not use branches at least during productiond and alpha phases. But if is
 
 # **Version list**
 
-**Release 0.1V (Day/month)**
+**Concept discovery**
+- Idea of the game
+- Organization
+- Sprite extraction
+- Mechanics
+
+**Release 0.5V Vertical Slice (07/04/2017)**
 - Entity manager system
-- Implemention of units
-- UI basics
+- Print of the map
+- One resouce
+- One enemy
+- Worker/s
+- Construction of towers
+- The town hall
+- UI without minimap or console
+
+**Release 1.0V Alpha (15/05/2017)**
+- All resouces done
+- All turrets done with each update
+- All enemies added
+- All UI done + start menu
+
+**Release 1.5V Gold (29/05/2017)
+- Perks added
+- All Iterations
 
 # **Delivery method**
 
