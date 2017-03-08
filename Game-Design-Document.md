@@ -582,7 +582,7 @@ Terrain Tiles size: 96x47 pixels.
 [Return to Index](#index)
 
 ###Minimap
-There will be a minimap in order to move in the map in an easier way.
+There will be a minimap in order to move in the map in an easier way. One screen will be equal to a 1/6 part of the map size.
 
 [Return to Index](#index)
 
