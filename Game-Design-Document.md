@@ -513,18 +513,18 @@ Each upgrade adds a new villager into the map to collect this resource (this vil
 
 |Resource level | Upgrade Cost | 
 |:-------------:|:------------:|
-|      1        |     300f     |
-|      2        |     500f     |
-|      3        |     750f     |
-|      4        |    1000f     |
-|      5        |    1300f     |
-|      6        |    1600f     |
-|      7        |    1900f     |
-|      8        |    2400f     |
-|      9        |    2900f     |
-|     10        |    3500f     |
-|     11        |    4000f     |
-|     11+    |4000f (+ 500f/each level)|
+|      2        |     300f     |
+|      3        |     500f     |
+|      4        |     750f     |
+|      5        |    1000f     |
+|      6        |    1300f     |
+|      7        |    1600f     |
+|      8        |    1900f     |
+|      9        |    2400f     |
+|     10        |    2900f     |
+|     11        |    3500f     |
+|     12        |    4000f     |
+|     12+    |4000f (+ 500f/each level)|
 
 Investigation: "Elemental" in order to investigate all other tower upgrades.
 When this is done you can investigate one for each elemntal upgrade: one for fire, another one for ice and the last one for air upgrades.
@@ -560,8 +560,6 @@ One to unlock them, one to upgrade their attack, and another one to upgrade thei
 ###Map Specifications
 
 Map dimensions: 120 x 120 (11520 x 5640 pixels).
-
-Terrain Tileset: -.
 
 Terrain Tiles size: 96x47 pixels.
 
