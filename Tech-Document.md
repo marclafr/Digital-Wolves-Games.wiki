@@ -76,7 +76,7 @@ We will not use branches at least during productiond and alpha phases. But if is
 
 # **Version list**
 
-**Concept discovery**
+**Concept discovery (10/03/2017)**
 - Idea of the game
 - Sprite extraction
 - Mechanics
@@ -84,29 +84,69 @@ We will not use branches at least during productiond and alpha phases. But if is
 - GDD
 - UI Document, Art Bible, Audio Bible, Tech Document, QA Plan, Production Plan
 
-**Release 0.5V Vertical Slice (07/04/2017)**
+**Release 0.1V  (18/03/2017)**
 - Entity manager system
 - Print of the map
-- One resouce without upgrades
-- One enemy (Type)
-- Worker/s
-- Construction of towers
-- The town hall
-- UI without minimap or console
+- Main HUD
+- Path Finding
+- Animations module
+- Unit move
+- Map tile textures
+- One resouce without upgrades sprites
+- Worker sprite
+- Building sprites zone
 
-**Release 1.0V Alpha (15/05/2017)**
-- All resouces done
-- All turrets done with each update
-- All enemies added
-- All UI done + start menu
 
-**Release 1.5V Gold (29/05/2017)
-- Perks added
-- All Iterations
+**Release 0.2V (25/03/2017)**
+
+- Unit Death animation
+- One enemy type 
+- Workers AI()
+- Turret without upgrades (attack animation)
+- UI Minimap, console (construction UI,construction percentage, building use)
+- Turrets (arrow sprite, construction sprite)
+- Music
+
+**Release 0.3V Vertical Slice (01/04/2017)**
+- Solving bugs and problems
+
+**Release 0.4V (08/04/2017)**
+- Turret Upgrades
+- Allied soldier (grup movement,AI function,creation function,sprites sound)
+- UI Settings, investigations and upgrade, sprites and sound
+- Turret Upgrade (sprites, sounds)
+- Walls sprites
+- Investigations sounds
+
+**Release 0.5V Alpha (15/04/2017)**
+- Turret Draw and attack animation
+- UI start Menu and console
+- Investigation class
+- Fire/ice animations
+- Enemies (sprites, sounds)
+- Trofies
+
+**Release 0.6V Alpha (22/04/2017)**
+- Walls drag and connect walls
+- Minimap
+
+**Release 0.7V Beta (22/04/2017)**
+- Solving bugs and testing the game
+
+**Release 0.8V Beta (6/04/2017)**
+- Solving bugs and testing the game
+
+**Release 0.9V (20/05/2017)**
+- Perks 
+- Iterations
+- Hot-keys
+
+**Release 1.0V (27/05/2017)**
+- Solving the last issues
 
 # **Delivery method**
 
-We use the VisualStudio 2015 to do this project. We got all sprites on png format, and we extract by XML to the code. The audio will be .wav format (except background music that will be .ogg). We will got a .txt document with introduction and instructions. 
+We use the VisualStudio 2015 to do this project. We got all sprites on png format, and we extract by XML to the code. The audio will be .wav format. We will got a .txt document with introduction and instructions. 
 We wil upload the releases on our github repository project every time that we get some new mechanics.
 
 [Return to Start](#game-concept)
