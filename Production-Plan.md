@@ -135,4 +135,33 @@ The intention of risk assessment is to have a plan in case any of the possible p
 ||4|5|6|8|12|20|
 ||5|6|7|9|13|21|
 
+###Risk analysis:
+
+|  Name   | Impact |Probability | Risk|
+|:----------:|:----:|:----:|:----:|
+|Map doesn’t print|5|1|17|
+|Resources don’t exist in game|3|1|5|
+|Resources are not collectable|3|3|7|
+|Resource sprite is wrong|2|1|3|
+|Entities aren’t created properly or at all|5|1|17|
+|Entities can not be selected|5|3|19|
+|Units Do not move|4|2|10|
+|Units move wrong|4|4|12|
+|Allied units AI doesn’t work|4|3|11|
+|Enemy AI doesn’t Work|5|3|19|
+|Unit sprite is wrong|3|1|5|
+|Animations do not work|4|3|11|
+|Unit does not blit|5|1|17|
+|Turret AI doesn’t work|5|2|18|
+|UI does not accomplish promised|5|3|19|
+|UI is not well positioned|2|2|4|
+|Pathfinding doesn’t work|4|3|11|
+|Sound Effects do not play|3|3|7|
+|Building sprite is wrong|3|1|5|
+|Music does not play|2|3|5|
+|Turrets do not upgrade|4|3|11|
+|Walls do not connect|4|4|12|
+|Start menu does not work|5|2|18|
+
+
 [Return to Index](#index)
