@@ -23,34 +23,36 @@ All established permanent values ​​will be "#define" at the beginning of the
 
 Use of all caps and underscore between words.
 
-Ej: WORKER_SPEED
+    #define WORKER_SPEED    
 
 **Functions**
 
-Use of capitalization at the begginig of a word without spaces or bars.
+Use of capitalization at the begginig of a word without spaces or bars and open braces at the next line of the function declaration.
 
-Ej: PathFinding();
-
-Open braces at the next line of the function declaration.
+    PathFinding()
+    {
+    
+    }
 
 **Variables**
 
 Use of lowercase on the word. Use of underscore between words.
 
-Ej: sword_damage
+    int sword_damage = 5;
 
 **Enumerations**
 
 Use of enumerations names..
 Enumerations components will be all in uppercase.
 
-Ej:
+    enum UNITS {WORKER,SWORDMAN,ARCHER};
 
 **Constructors**
 
 Will initialization without list.
 
-Ej:
+    MyClass::MyClass(): capacity(15), data(NULL), len(0){}
+
 
 
 # **Traget hardware**
