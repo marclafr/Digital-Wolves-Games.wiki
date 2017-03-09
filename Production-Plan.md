@@ -84,7 +84,19 @@ Assuming everything in the Vertical Slice
 
 ##Milestones
 
+###Calendar:
+![Calendar](https://s7.postimg.org/71qy31szf/milestone_calendar.png)
 
+###Vertical Slice:
+![Vertical Slice](https://s7.postimg.org/hehu2vbwb/milestone_vertical.png)
+
+###Alpha:
+![alpha1](https://s7.postimg.org/d04rdaby3/milestone_alpha1.png)
+
+![alpha2](https://s7.postimg.org/egg9vfeuz/milestone_alpha2.png)
+
+###Gold:
+![Gold](https://s7.postimg.org/ydm74dxq3/milestone_gold.png)
 
 [Return to Index](#index)
 
