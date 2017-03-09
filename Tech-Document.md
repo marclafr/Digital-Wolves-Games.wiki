@@ -124,7 +124,7 @@ We will not use branches at least during productiond and alpha phases. But if is
 - Investigation class
 - Fire/ice animations
 - Enemies (sprites, sounds)
-- Trofies
+- Trophies
 
 **Release 0.6V Alpha (22/04/2017)**
 - Walls drag and connect walls
