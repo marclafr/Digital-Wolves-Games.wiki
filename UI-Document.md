@@ -12,6 +12,10 @@
 4. [Flow chart and workflows](#flow-chart-and-workflows)
  1. [UI Flow chart](#ui-flow-chart)
  2. [Workflows](#workflows)
+5. [Art Sheet](#art-sheet)
+ 1. [Main Menu](#main-menu)
+ 2. [HUD](#hud)
+ 3. [Fonts](#fonts)
 
 ## Introduction
 
@@ -40,6 +44,10 @@ The main menu contains the next elements:
 ![history](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/history.jpg?raw=true)
 - Info: the big flag is a button that provides access to some info about the team.
 ![info](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/info.jpg?raw=true)
+- Trophies: some achievements for player.
+
+![tropyes](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/Art%20Sheet/trophy.png?raw=true)
+
 - Exit: Quit the application.
 
 [Return to Index](#index)
@@ -162,5 +170,39 @@ The main loop of user interface.
 
 #### HUD (In-Game)
 ![HUD workflow](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/UI%20flow%20chart%20and%20workflows/HUD%20workflow.png?raw=true)
+
+[Return to Index](#index)
+
+## Art Sheet
+
+### Main Menu
+
+![Main Menu Sheet](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/Art%20Sheet/Main%20menu.png?raw=true)
+
+Button:
+
+![Button Sheet](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/Art%20Sheet/button.png?raw=true)
+
+[Return to Index](#index)
+
+### HUD
+
+![HUD Sheet](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/Art%20Sheet/HUD.png?raw=true)
+
+[Return to Index](#index)
+
+### Fonts
+
+- Lucida Blackletter:
+
+![Lucida Blackletter Sheet](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/Art%20Sheet/Lucida%20Blackletter.png?raw=true)
+
+- Lucida Black Italic:
+
+![Lucida Black ItalicSheet](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/Art%20Sheet/Lucida%20Black%20Italic.png?raw=true)
+
+- Lucida MT Italic:
+
+![Lucida MT ItalicSheet](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/UI_document/Art%20Sheet/Lucida%20MT%20Italic.png?raw=true)
 
 [Return to Index](#index)
