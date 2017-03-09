@@ -102,6 +102,17 @@ Assuming everything in the Vertical Slice
 
 ##Risk assesment
 
+The intention of risk assessment is to have a plan in case any of the possible problems that might occur during production actually happens. So that a planned solution or action is in place and the damage done by it can be minimized. To asses each possible problem two factors will be taken into account: impact and probability. Impact represents the weight that a given problem might have in the final product; delaying milestones or tasks and making the end product ultimately worse. Probability represents the chances of a given problem to actually occur. Impact and probability will combine to define a numerical value for each problem, that will determine its risk.
+
+###Impact:
+
+|     |  Impact  |Time|Quality  |
+|:----------:|:----:|:----:|:----:|
+|1|Very Low|Will not push back milestones and calendar in any way which is significant|The end product will not suffer significant loss, result will be almost unnoticed by the end user|
+|2|Low|Will mildly push back milestones and calendar individually|The end product will suffer mildly, losing extra features not related to the core gameplay|
+|3|Medium|Will push back milestones and calendar individually but doesn’t affect others|The end product will suffer some loss to its core gameplay and features|
+|4|High|Will push back milestones and calendar a lot, it must be fixed and affects other workers|The end product will suffer significant loss to its core gameplay and features|
+|5|Very High|Will push back milestones and calendar, it freezes production and solving this is imperative and must be done ASAP|The end product’s core gameplay will be broken and unusable if not fixed|
 
 
 [Return to Index](#index)
