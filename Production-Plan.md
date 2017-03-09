@@ -114,5 +114,25 @@ The intention of risk assessment is to have a plan in case any of the possible p
 |4|High|Will push back milestones and calendar a lot, it must be fixed and affects other workers|The end product will suffer significant loss to its core gameplay and features|
 |5|Very High|Will push back milestones and calendar, it freezes production and solving this is imperative and must be done ASAP|The end product’s core gameplay will be broken and unusable if not fixed|
 
+###Probability:
+
+|     |  Scale |Probability|
+|:----------:|:----:|:----:|
+|1|Very Low|This is very unlikely to happen|
+|2|Low|This will probably not happen|
+|3|Medium|This might happen|
+|4|High|There is a real possibility of this happening|
+|5|Very High|This is almost inevitable|
+
+###Risk value:
+
+|     |    | | Impact||||
+|:----------:|:----:|:----:|:----:|:----:|:----:|:----:|
+|||1|2|3|4|5|
+||1|2|3|5|9|17|
+||2|3|4|6|10|18|
+|Probability|3|4|5|7|11|19|
+||4|5|6|8|12|20|
+||5|6|7|9|13|21|
 
 [Return to Index](#index)
