@@ -70,8 +70,11 @@ Our minimum specifications will be the hardwere of our university laptops.
 
 **Characteristics**
 
-- Intel Core I3.
-- AMD Radeon.
+- Intel Core I3
+- AMD Radeon
+- 
+- 2GB RAM
+- Windows 10
 
 # **Performance budgets**
 
