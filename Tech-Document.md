@@ -27,11 +27,19 @@ Use of all caps and underscore between words.
 
 **Functions**
 
-Use of capitalization at the begginig of a word without spaces or bars and open braces at the next line of the function declaration.
+Use of capitalization at the begginig of a word without spaces or bars and open braces at the next line of the function declaration. “Else” and “else if” will put on the next line after the “if” closing braces, and we aligned with “if” position.
 
-    PathFinding()
-    {
-    
+    void PathFinding(position)
+        {
+        if (position != goal)
+        {
+            position = goal;
+            Changed = true;
+        }
+        else
+        {
+            Changed = false;
+        }
     }
 
 **Variables**
@@ -69,7 +77,7 @@ Our minimum specifications will be the hardwere of our university laptops.
 
 To improve our game we will use **Dr.Memory**. To clean up all memory leaks.
 
-Also we will use a function that we create to measure the function timings. We will stimated a time for the functions, at last if the time is above frome the expected we will optimize the function.  
+Also we will use **Brofiler** to measure the function timings. We will stimated a time for the functions, at last if the time is above frome the expected we will optimize the function.  
 We will use like a guide to organize and distribute time on functions.
 
 # **Branching policy**
