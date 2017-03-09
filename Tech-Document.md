@@ -63,22 +63,23 @@ Will initialization without list.
 
 
 
-# **Traget hardware**
+# **Target hardware**
 
 At the moment, we will focus to launch the game on PC platform. If succes we will propose to expand maybe on another platform.
 Our minimum specifications will be the hardwere of our university laptops.
 
 **Characteristics**
 
-- Intel Core I3
-- AMD Radeon..
+- Intel Core I3.
+- AMD Radeon.
 
 # **Performance budgets**
 
+We will set our game at 30fps.
+
 To improve our game we will use **Dr.Memory**. To clean up all memory leaks.
 
-Also we will use **Brofiler** to measure the function timings. We will stimated a time for the functions, at last if the time is above frome the expected we will optimize the function.  
-We will use this like a guide to organize and distribute time on functions.
+Also we will use **Brofiler** to measure the function timings. We will stimated a time for the functions, at last if the time is above frome the expected we will optimize the function. We will use this like a guide to organize and distribute time on functions.
 
 # **Branching policy**
 
