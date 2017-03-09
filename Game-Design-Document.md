@@ -556,7 +556,7 @@ One to unlock them, one to upgrade their attack, and another one to upgrade thei
 
 ##Map
 
-![Map](https://s22.postimg.org/4sqfugstt/map.jpg)
+![Map](https://s11.postimg.org/gl6il5b43/Map.jpg)
 
 ###Map Specifications
 
