@@ -1,11 +1,11 @@
-#Index
+# Index
 1. [Licenses](#licenses)
 2. [Scrum](#scrum)
 3. [Dependencies](#dependencies)
 4. [Milestones](#milestones)
 5. [Risk assesment](#risk-assesment)
 
-##Licenses
+## Licenses
 [MIT License](http://pugixml.org/license.html)
 
 [SDL library](https://www.libsdl.org/license.php)
@@ -16,7 +16,7 @@
 
 [Return to Index](#index)
 
-##Scrum
+## Scrum
 
 Sprints: 1 week
 
@@ -46,11 +46,11 @@ Every scrum sprint will have:
 
 [Return to Index](#index)
 
-##Dependencies
+## Dependencies
 
 The plan is to understand what tasks are needed in order to start others so that the minimum of tasks end up in a frozen state waiting for some other task to finish. This is vital for a good organization and so that milestones are met or delayed minimally and calendar can be met and followed in the most optimal manner.
 
-###Vertical slice:
+### Vertical slice:
 
 |    Name    |  Is needed for  |
 |:----------:|:----:|
@@ -65,7 +65,7 @@ The plan is to understand what tasks are needed in order to start others so that
 |Death sprites & sound | Enemy death animation|
 
 
-###Alpha:
+### Alpha:
 
 Assuming everything in the Vertical Slice
 
@@ -82,29 +82,29 @@ Assuming everything in the Vertical Slice
 
 [Return to Index](#index)
 
-##Milestones
+## Milestones
 
-###Calendar:
+### Calendar:
 ![Calendar](https://s7.postimg.org/71qy31szf/milestone_calendar.png)
 
-###Vertical Slice:
+### Vertical Slice:
 ![Vertical Slice](https://s7.postimg.org/hehu2vbwb/milestone_vertical.png)
 
-###Alpha:
+### Alpha:
 ![alpha1](https://s7.postimg.org/d04rdaby3/milestone_alpha1.png)
 
 ![alpha2](https://s7.postimg.org/egg9vfeuz/milestone_alpha2.png)
 
-###Gold:
+### Gold:
 ![Gold](https://s7.postimg.org/ydm74dxq3/milestone_gold.png)
 
 [Return to Index](#index)
 
-##Risk assesment
+## Risk assesment
 
 The intention of risk assessment is to have a plan in case any of the possible problems that might occur during production actually happens. So that a planned solution or action is in place and the damage done by it can be minimized. To asses each possible problem two factors will be taken into account: impact and probability. Impact represents the weight that a given problem might have in the final product; delaying milestones or tasks and making the end product ultimately worse. Probability represents the chances of a given problem to actually occur. Impact and probability will combine to define a numerical value for each problem, that will determine its risk.
 
-###Impact:
+### Impact:
 
 |     |  Impact  |Time|Quality  |
 |:----------:|:----:|:----:|:----:|
@@ -114,7 +114,7 @@ The intention of risk assessment is to have a plan in case any of the possible p
 |4|High|Will push back milestones and calendar a lot, it must be fixed and affects other workers|The end product will suffer significant loss to its core gameplay and features|
 |5|Very High|Will push back milestones and calendar, it freezes production and solving this is imperative and must be done ASAP|The end product’s core gameplay will be broken and unusable if not fixed|
 
-###Probability:
+### Probability:
 
 |     |  Scale |Probability|
 |:----------:|:----:|:----:|
@@ -124,23 +124,23 @@ The intention of risk assessment is to have a plan in case any of the possible p
 |4|High|There is a real possibility of this happening|
 |5|Very High|This is almost inevitable|
 
-###Risk value:
+### Risk value:
 
-|     |    | | Impact||||
-|:----------:|:----:|:----:|:----:|:----:|:----:|:----:|
-|||1|2|3|4|5|
-||1|2|3|5|9|17|
-||2|3|4|6|10|18|
-|Probability|3|4|5|7|11|19|
-||4|5|6|8|12|20|
-||5|6|7|9|13|21|
+|     |    |    | Impact|      |      |      |
+|:---:|:--:|:--:|:-----:|:----:|:----:|:----:|
+|     | 1  | 2  |   3   |   4  |  5   |
+|     | 1  | 2  |   3   |   5  |  9   |  17  |
+|     | 2  | 3  |   4   |   6  |  10  |  18  |
+|Probability|   3|4|5|7|   11  |  19  |
+|     | 4  | 5  |  6    |   8  |  12  |  20  |
+|     | 5  | 6  |  7    |   9  |  13  |  21  |
 
-###Risk analysis:
+### Risk analysis:
 
 |  Name   | Impact |Probability | Risk|
 |:----------:|:----:|:----:|:----:|
 |Map doesn’t print|5|1|17|
-|Resources don’t exist in game|3|1|5|
+| Resources don’t exist in game | 3 | 1 | 5 |
 |Resources are not collectable|3|3|7|
 |Resource sprite is wrong|2|1|3|
 |Entities aren’t created properly or at all|5|1|17|
