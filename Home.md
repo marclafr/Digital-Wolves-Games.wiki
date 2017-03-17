@@ -1,12 +1,12 @@
-#Age Of Empires 2: Defenders
+# Age Of Empires 2: Defenders
 
-##Intro
+## Intro
 
 Age Of Empires 2: Defenders is a game for the Project 2 subject on the Design and Development of Videogames degree at Centre de la Imatge i la Tecnologia Multimedia (CITM), Terrassa. Our aim will be to create a Tower Defense with some mechanics, units, buildings and art from Age of Empires II: The Age of Kings, developed by Ensemble Studios.
 
 ![Age Of Empires II: Defenders](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Portada_2.png)
 
-##Team members
+## Team members
 
 Digital Wolves Games is a team that consists of 7 members full of very different personalities with unique features, and we are ready to face this challenge in the best possible way.
 
@@ -23,7 +23,7 @@ Each member will speciallisize in a branch during the development of the game:
 |Management|Martí Majó| https://github.com/martimyc|
 |QA | Marc Samper|https://github.com/marcsamper|
 
-##Index
+## Index
 
 1. [History of Age of Empires II: The Age of Kings](https://github.com/marclafr/Digital-Wolves-Games/wiki/History-of-Age-Of-Empires-II:-The-Age-of-Kings): A general analysis of the original game.
 2. [Game Design Document](https://github.com/marclafr/Digital-Wolves-Games/wiki/Game-Design-Document): History of the game and its objectives, game pilars, gameplay phases and controls.
