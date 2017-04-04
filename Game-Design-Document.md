@@ -556,6 +556,22 @@ One to unlock them, one to upgrade their attack, and another one to upgrade thei
 
 ## Map
 
+## Vertical Slice Map(Version 0.5)
+
+![Version 0.5 Map](https://s8.postimg.org/vbnrzhakl/Mapa_VS.jpg)
+
+### Collisions Map
+
+![Version 0.5 Map Collisions](https://s8.postimg.org/jy18oa01x/Mapa_VS_Collisions.jpg)
+
+### Map Specifications
+
+Map dimensions: 50 x 50 (4800 x 2350 pixels).
+
+Terrain Tiles size: 96x47 pixels.
+
+## Final Map
+
 ![Map](https://s11.postimg.org/gl6il5b43/Map.jpg)
 
 ### Map Specifications
