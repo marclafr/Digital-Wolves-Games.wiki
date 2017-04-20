@@ -18,7 +18,7 @@
 9. [Trophies](#trophies)
 
 
-##Overview
+## Overview
 
 In this game, being the commander from one of your civilization outpost, this land is quite new and unexplored to your empire. One day the people from this land started attacking you, you send a report to your king as you predict you will need some reinforcements, but those will take some time to get here. Defend your position meanwhile!
 
@@ -32,7 +32,7 @@ Show them they can't mess with you!
 
 [Return to Index](#index)
 
-##Objectives
+## Objectives
 
 The objective of the game is to defend your city until the reinforcements come.
 
@@ -54,7 +54,7 @@ The time has passed, your camp has grown enough to disconcert the other civiliza
 
 In this part we explain the different buildings, what each of them do, its costs, and other important information.
 
-####How to build
+#### How to build
 
 In the bottom zone there are the images of all available  buildings you can build, by clicking any of them (only possible if you have enough resources to build it) and moving the mouse into the map, a image of the build will appear in the position you are about to build (position of the mouse). If it is shown like it was already build, it means you can build it in that position, if it appears with a red color like the following image, it means you can't build it in that position.
 
@@ -208,6 +208,7 @@ Infantry units are unranged foot soldiers, who in general have comparatively low
 
 #### Cavalry:
 Generally speaking, cavalry units are mounted units with high speed, attack, HP, and armor. They have no range. In direct combat, they easily overpower archer, infantry, and siege units.
+
 ##### Scout Cavalry:
 ![ Scout Cavalry Img]( https://s2.postimg.org/evzx09hw9/Scout_Cavalry_Icon.jpg)
 
@@ -289,6 +290,7 @@ Elite Battle Elephant will only appear after wave 10.
 
 #### Archers
 While being being comparatively frail, all archer units possess a ranged attack, giving them an edge over unranged units. Most archers are foot soldiers, but there are also mounted variants. Cavalry Archers set themselves apart from foot archers by having an above average speed, making them able to hit-and-run enemy foot soldiers without casualties.
+
 ##### Archer:
 ![ Archer Img]( https://s24.postimg.org/gbf80uoid/Archer_Icon.jpg)
 
@@ -351,6 +353,7 @@ While being being comparatively frail, all archer units possess a ranged attack,
 #### Siege Weapons:
 Siege Weapons are powerful machines that excel at taking enemy buildings down.
 All Siege Weapons are unlocked for the IA after wave 10. Player can't build them.
+
 ##### Battlering Ram:
 ![ Battlering Ram Img]( https://s13.postimg.org/ig1iijl3b/Battering_Ram_Icon.jpg)
 
@@ -606,7 +609,8 @@ There will be a minimap in order to move in the map in an easier way. One screen
 
 [Return to Index](#index)
 
-##Gameplay phases
+## Gameplay phases
+
 Waves: 
 The game will start once the player clicked the following button, after this, the player will start collecting resources and the first wave will appear.
 
