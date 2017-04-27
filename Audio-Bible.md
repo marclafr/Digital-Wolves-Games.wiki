@@ -27,7 +27,7 @@ Link [here](https://drive.google.com/drive/folders/0B80NMU66y2vgbjJETXlzamQ5ZE0)
 
 ### Buildings
 ***
-Link [here] (https://drive.google.com/drive/folders/0B80NMU66y2vgVDdiTWZiWmVCa0E?usp=sharing) to the buildings sounds
+Link [here](https://drive.google.com/drive/folders/0B80NMU66y2vgVDdiTWZiWmVCa0E?usp=sharing) to the buildings sounds
 
 #### Towers
 
