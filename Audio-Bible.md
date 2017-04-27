@@ -1,16 +1,16 @@
-#Audio Bible
+# Audio Bible
 This document describes all sounds for Age Of Empires 2 : Defenders
 
-##Audio Style
+## Audio Style
 Age Of Empires 2 : Defenders is based on the medieval age. Music will be epic medieval songs like The Lord of The Rings. The idea is to pass on the sensation of epicness during the game.
 Sound effects are going to complement the music to take the player to a medieval age. To swords fighting, arrows and buildings being build to fire, ice and explosions.
 
-###Music
+### Music
 ***
 Link [here](https://drive.google.com/drive/folders/0B80NMU66y2vgbjJETXlzamQ5ZE0) to the music library
 
-####Enviroment
-#####Build phase
+#### Enviroment
+##### Build phase
 * Music03
 * Music06
 * Music07
@@ -19,57 +19,57 @@ Link [here](https://drive.google.com/drive/folders/0B80NMU66y2vgbjJETXlzamQ5ZE0)
 * Music12
 
 
-#####Combat phase
+##### Combat phase
 * Music09
 * Music14
 * Music18
 * Music20
 
-###Buildings
+### Buildings
 ***
 Link [here] (https://drive.google.com/drive/folders/0B80NMU66y2vgVDdiTWZiWmVCa0E?usp=sharing) to the buildings sounds
 
-####Towers
+#### Towers
 
-#####To Build
+##### To Build
 Everytime you build a tower it will alternate those sounds
 * Construction01
 * Construction02
 
-#####Upgrade sound
+##### Upgrade sound
 * Keep01
 
-#####Fire sound
+##### Fire sound
 * Canon01
 
-####Walls
+#### Walls
 
-#####To Build
+##### To Build
 * Wall01
 
-#####Upgrade sound
+##### Upgrade sound
 * Keep01
 
-####Obelisk
+#### Obelisk
 When its build
 * Wonder
 
-####University
+#### University
 Everytime university is clicked and wasn't focused. If it was focused the sound doesn't do anything
 * University
 
-####Hill Fort
+#### Hill Fort
 Everytime university is clicked and wasn't focused. If it was focused the sound doesn't do anything
 * Siege_Workshop
 
-###Units
+### Units
 ***
 Link [here](https://drive.google.com/drive/folders/0B80NMU66y2vgeTNhRHdqRG9OdE0?usp=sharing) for the units sounds
 
-####Villager
+#### Villager
 * Villager
 
-####Infantry
+#### Infantry
 * Swordfight01
 * Swordfight02
 * Swordfight03
@@ -89,7 +89,7 @@ Link [here](https://drive.google.com/drive/folders/0B80NMU66y2vgeTNhRHdqRG9OdE0?
 * Male_Death04
 * Male_Death05
 
-#####Cavalry
+##### Cavalry
 * Horse_Snort04
 * Horse_Snort05
 * Horse_Snort07
@@ -99,30 +99,30 @@ Link [here](https://drive.google.com/drive/folders/0B80NMU66y2vgeTNhRHdqRG9OdE0?
 * Cavalry_Death01
 * Cavalry_Death05
 
-#####Archers
+##### Archers
 * Arrow01
 * Arrow02
 * Arrow04
 * Ballista01
 * Ballista04
 
-#####Siege
+##### Siege
 * Battering_Ram01
 * Catapult01
 * Trebuchet_Firing01
 
 * Siege_destroyed01
 
-###Menu and UI
+### Menu and UI
 ***
 Link [here](https://drive.google.com/drive/folders/0B80NMU66y2vgVzlOclJUTFdUams?usp=sharing) to the Menu and UI sounds library
 
-####Menu background music
+#### Menu background music
 * Main_Theme01
 * Main_Theme02
 * Main_Theme03
 
-####End Game
+#### End Game
 * Won_Game01
 * Won_Game02
 * Lost_Game01
@@ -130,7 +130,7 @@ Link [here](https://drive.google.com/drive/folders/0B80NMU66y2vgVzlOclJUTFdUams?
 * Credits01
 * Credits02
 
-####UI Option
+#### UI Option
 Everytime a UI option is focused
 * Ui Option
 
