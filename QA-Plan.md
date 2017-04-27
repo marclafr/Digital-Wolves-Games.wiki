@@ -2,11 +2,11 @@
 
 In this document we will determinate how our process of QA will work, how we will classify the bugs and how we will fix   them.  
 
-#BUG CLASSIFICATION: 
+# BUG CLASSIFICATION: 
 
 In Age of Empire II Defence we will classify the bugs by priority and severity, then we will give every bug a status:   
 
-##Priority:
+## Priority:
 
 Priority will indicate the urgency with which it would need to be fixed. There are 4 types of priority:  
 
@@ -15,7 +15,7 @@ Priority will indicate the urgency with which it would need to be fixed. There a
 - P3 (Medium): It is an issue that must be solved as it can cause problems in the future.  
 - P4 (Low): Remains an issue but by its nature is not a problem that needs to be addressed immediately, they are usually   cosmetic problems  
 
-##Severity:
+## Severity:
 
 Severity would indicate the effect it has on the system in terms of its impact.    
 
@@ -24,7 +24,7 @@ Severity would indicate the effect it has on the system in terms of its impact.
 - S3 (Moderate): A slight defect, but still exhibiting an unacceptable behaviour on the functionality.  
 - S4 (Low): A minor error that minimally affects the functionality.  
 
-##STATUS:
+## STATUS:
 
 When we have set the priority and the severity we will classify them depending on its status. The status will be   classified by the QA leader. The bug status is a mark that tells us in which situation is that issue in progress.  
 Different status:  
@@ -41,7 +41,7 @@ Different status:
 - Reopen: Does not meet the requirements of QA and the problem must be solved.  	
 - Closed: The problem has been solved.  
 
-##BUG NOTIFICATION TEMPLATE:
+## BUG NOTIFICATION TEMPLATE:
 
 To notify the bugs to the development team, we will use the following template above. Every time we are in playtest time,   when finding a bug, team will have to report it in GitHub with the issues.  
 
@@ -54,7 +54,7 @@ To notify the bugs to the development team, we will use the following template a
 - Severity: The effect the bug has on the system in terms of its impact.  
 - Screenshot: A snap shot of the application to show the error when it happened.  
 
-###EXAMPLE:
+### EXAMPLE:
 
 - Status: Work in progress.    
 - Title: Dead animation.    
@@ -66,25 +66,25 @@ To notify the bugs to the development team, we will use the following template a
 - Priority: P2.    
 - Severity: S2.    
 
-##Playtesting and Cycle:
+## Playtesting and Cycle:
 
 In this section we will explain how we do the tests in the different stages of Age of Empires II Defence. All tests will   be done every major update.  
 	
-###Pre-Production:
+### Pre-Production:
 
 The tests will be directed tests and their duration will be around 15 minutes. Directed tests are done when the   development team has specific areas of features of the game that they want the testers to focus on. In order to achieve   that, in pre-production stage, the member of the team doing the tests will be QA lead. The goal of this test is to   complete each action that is requested by the development team. In the following chart, we will determine how the process    in pre-production stage will be done.  
 
 ![](https://github.com/marcsamper/Project-QA-Image/blob/master/1.PNG)
 
 
-###Alpha:
+### Alpha:
 
  The test will be directed test and their duration will be around 30-45 minutes. In contrast with the pre-production   stage, in Alpha, all the team will be doing tests. The goal of the test is the same as the pre-production stage, complete   each action that is requested by development team. In the following chart, we will determine how the process in Alpha   stage will be done.  
 
 ![](https://github.com/marcsamper/Project-QA-Image/blob/master/2.PNG)
 
 
-###Beta:
+### Beta:
 
 The test will be exploratory testing and their duration will be around 45-60 minutes. With this method of testing, the   testers will not be guided by the production team. This is the best method to catch bugs that are unseen by programmers.   Many bugs are discovered by the unpredictability and diversity of testers play styles. In this stage, the testers will be      external players of the team. The the team can give tips when performing the exploratory test:  
 This is the flow chart to determine how the process in Beta stage will be done:  	
