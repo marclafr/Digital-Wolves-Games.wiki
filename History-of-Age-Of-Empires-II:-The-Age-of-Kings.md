@@ -1,14 +1,14 @@
-##Similar games
+## Similar games
 By that time, there were similar games like Age of Empires II, such as StarCraft (1998), Command & Conquer: Tiberian Sun(1999), Seven Kingdoms II: The Fryhtan Wars(1999) and Homeworld(1999), which was also remastered in 2015.
 
-##Market positioning
+## Market positioning
 Three months after its release, two million copies of The Age of Kings had been shipped, and it topped sales charts in seven countries.
 
 Also, thanks to its HD version, the game is still successful, right now (04/03/2017, at 13:12) there are 7,717 players online in Steam, while the top of the day was 11,207.
 
-##Technical profile
+## Technical profile
 
-###Original:
+### Original:
 - Operating system: Microsoft Windows 95, Microsoft Windows 95 or later, Microsoft Windows NT 4.0 or later, Microsoft Windows 98.
 - Min Supported Color Depth: 8-bit (256 colors).
 - Min Player Connection Speed: 28.8 Kbps.
@@ -21,7 +21,7 @@ Also, thanks to its HD version, the game is still successful, right now (04/03/2
 - VRAM: 2 MB.
 - Processor type: Pentium (recommended:III).
 
-###HD Version:
+### HD Version:
 Requirements:
 - OS: Windows Vista, 7, 8 Pro+.
 - Processor: 1.2GHZ CPU.
@@ -37,7 +37,7 @@ Max FPS can be changed by typping "setmaxfps *number*", though in single player 
 
 
 
-##History of Age Of Empires II
+## History of Age Of Empires II
 
 Age of Empires II: The Age of Kings is a real-time strategy videogame (RTS) developed by Ensemble Studios and published by Microsoft. Released in 1999 for Windows and Mac OS, it was the second game in the successful Age of Empires series.
 A PlayStation 2 version was released by Konami in 2001.
