@@ -96,17 +96,9 @@ As we do with the rest of the buildings, by clicking the wall icon you will sele
 | Stone Wall |  800 |       5s     | 15 seconds | ![Stone Wall Image](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/GDD/Wall2.PNG) |
 |Hard Stone Wall|  1300 |   8s     | 20 seconds | ![Hard Stone Wall Image](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/GDD/Wall3.PNG) |
 
-
-#### Obelisk
-
-A building that increases the damage of the towers around it.
-
-|  HP  |Bonus Damage | Cost to Build | Build Time |Image|
-|:----:|:-----------:|:------------:|:----------:|:----:|
-|  500 |      5      |   300w 400g  | 10 seconds | ![Obelisk Image](https://s30.postimg.org/okejxx9kx/Egy_obelisk.jpg) |
-
-
 #### University
+
+![University Img](https://s16.postimg.org/7w07qoq5x/university.png)
 
 Used in order to do all the avaiable [investigations](#investigations).
 
@@ -511,48 +503,30 @@ Every villager generates 500 of it's resource per minute.
 
 ### Investigations
 
+All investigations cost GOLD.
+
 Infinite resources upgrades!!
 You can upgrade each resource infinite times in each building that stores those.
-Each upgrade adds a new villager into the map to collect this resource (this villager can't be changed in another resource) and each time you upgrade, the next one will cost more resources.
+Each upgrade reduce the time you need to collect resources, each time you upgrade them, the next one will cost 150 extra gold. If you upgrade too many times and your villagers can't get resources faster, you will get more resources every time the collect them :)
 
-|Resource level | Upgrade Cost | 
-|:-------------:|:------------:|
-|      2        |     300f     |
-|      3        |     500f     |
-|      4        |     750f     |
-|      5        |    1000f     |
-|      6        |    1300f     |
-|      7        |    1600f     |
-|      8        |    1900f     |
-|      9        |    2400f     |
-|     10        |    2900f     |
-|     11        |    3500f     |
-|     12        |    4000f     |
-|     12+    |4000f (+ 500f/each level)|
+You can investigate one for each elemental upgrade: one for fire, another one for ice and the last one for air upgrades.
 
-Investigation: "Elemental" in order to investigate all other tower upgrades.
-When this is done you can investigate one for each elemntal upgrade: one for fire, another one for ice and the last one for air upgrades.
-
-3 investigations for each type: Infantry, Archers and Cavalry.
-One to unlock them, one to upgrade their attack, and another one to upgrade their defense.
+2 investigations for each type: Infantry, Archers and Cavalry.
+One to upgrade their attack, and another one to upgrade their defense.
 
 ![](https://s12.postimg.org/l8h7oav8t/investigations_tree.png)
 
 |  Investigation   |     Cost     | Usage|Time to complete|
 |:----------------:|:------------:|:----:|:------:|
-|  Train Cavalry   |     150g     | Allows to train Cavalry units | 15s |
 | Attack Cavalry++ |     300g     | All Cavalry units attack +7   |30s |
 |Defense Cavalry++ |     300g     | All Cavalry units armor +4   |25s |
-| Train Infantry   |     100g     | Allows to train Infantry units |15s |
 | Attack Infantry++|     300g     | All Infantry units attack +6   |30s |
 |Defense Infantry++|     300g     | All Infantry units armor +4   |25s |
-| Train Archers    |     150g     | Allows to train Archers units |15s |
 | Attack Archers++ |     300g     | All Archers units attack +5   |30s |
 |Defense Archers++ |     300g     | All Archers units armor +3   |25s |
-|Elemental |     100g     | Allows to investigate *Fire Towers*, *Ice Towers* and *Air Towers*   |10s |
-|Fire Towers|     200g     | Allows to upgrade Towers to Fire Towers   |10s |
-|Ice Towers|     250g     | Allows to upgrade Towers to Ice Towers   |10s |
-|Air Towers |     300g     | Allows to upgrade Towers to Air Towers  |10s |
+|Fire Towers|     250g     | Allows to upgrade Towers to Fire Towers   |10s |
+|Ice Towers|     300g     | Allows to upgrade Towers to Ice Towers   |10s |
+|Air Towers |     200g     | Allows to upgrade Towers to Air Towers  |10s |
 
 
 [Return to Index](#index)
