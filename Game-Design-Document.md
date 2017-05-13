@@ -514,7 +514,7 @@ You can investigate one for each elemental upgrade: one for fire, another one fo
 2 investigations for each type: Infantry, Archers and Cavalry.
 One to upgrade their attack, and another one to upgrade their defense.
 
-![Investigations Tree](https://s18.postimg.org/5hwn81hnt/putamerdawiki.png)
+![Investigations Tree](https://s3.postimg.org/3rgxx3ts3/putamerdawiki.png)
 
 |  Investigation   |     Cost     | Usage|Time to complete|
 |:----------------:|:------------:|:----:|:------:|
