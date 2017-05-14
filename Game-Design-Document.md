@@ -488,16 +488,14 @@ This unit has increased damage against buildings: +500.
 [Return to Index](#index)
 
 ### Resource management
-All 4 original resources from age are in the game (food, wood, gold and quarry).
 
-There will be an special isolated area where you can collect all of them with your resource buildings, each resource will have a building, this place will have infinite resorces, so you can't run off of them. Every resource building will have one villager.
+All 4 original resources from age are in the game (food, wood, gold and stone).
 
-There will be also some upgrades in order to collect resources faster, every time you upgrade a resource building another villager will appear in that resource and your production will increase. The villagers will have a linear path from the resource to the resource building. You can't move villagers, they can't move through other resource buildings.
+There will be an special isolated area where you can collect all of them with your resource buildings, each resource will have a building, which will collect resources.
 
-The resources will be a forest, a farm, a gold mine and a quarry.
-The resources buildings will be a mill, a lumber camp and a mining camp.
+There will be also some upgrades in order to collect resources faster, every time you upgrade a resource building (from the university, another villager will appear in that resource and your production will increase.
 
-Every villager generates 500 of it's resource per minute.
+The resources buildings will be a sawmill, a mill, a gold mine and a quarry.
 
 [Return to Index](#index)
 
