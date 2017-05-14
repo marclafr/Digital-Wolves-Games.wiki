@@ -12,10 +12,11 @@
  4.   [Investigations](#investigations)
 5. [Map](#map)
  1.   [Minimap](#minimap)
-6. [Activity Loops Flow Chart](#activity-loops-flow-chart)
-7. [Gameplay phases](#gameplay-phases)
-8. [Controls](#controls)
-9. [Trophies](#trophies)
+6. [Tutorial](#tutorial)
+7. [Activity Loops Flow Chart](#activity-loops-flow-chart)
+8. [Gameplay phases](#gameplay-phases)
+9. [Controls](#controls)
+10. [Trophies](#trophies)
 
 
 ## Overview
@@ -365,6 +366,14 @@ Terrain Tiles size: 96x47 pixels.
 There will be a minimap in order to move in the map in an easier way. One screen will be equal to a 1/6 part of the map size.
 
 [Return to Index](#index)
+
+## Tutorial
+
+There is a small tutorial.
+
+In the menu you have the option to enter the tutorial instead of the main game.
+
+In this tutorial you will recieve instructions to understand all the controls there are in the game, such as build towers, do investigations or train soldiers, between others.
 
 ## Activity Loops Flow Chart
 ![Flow Chart](https://s21.postimg.org/7lsai0w7r/Activity_Loops.png)
