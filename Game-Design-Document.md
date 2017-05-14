@@ -337,11 +337,11 @@ Terrain Tiles size: 96x47 pixels.
 
 ## Final Map
 
-![Map](https://s11.postimg.org/gl6il5b43/Map.jpg)
+![Map](https://s11.postimg.org/pxpimot2r/Alpha_One.png)
 
 ### Map Specifications
 
-Map dimensions: 120 x 120 (11520 x 5640 pixels).
+Map dimensions: 75 x 75 (7200 x 3525 pixels).
 
 Terrain Tiles size: 96x47 pixels.
 
