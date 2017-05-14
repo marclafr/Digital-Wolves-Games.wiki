@@ -102,35 +102,26 @@ As we do with the rest of the buildings, by clicking the wall icon you will sele
 
 Used in order to do all the avaiable [investigations](#investigations).
 
-#### Training Camp
+#### Townhall
 
-Used to train non-mounted units.
+![Townhall](https://s16.postimg.org/xg42c0oat/tonhall.png)
 
-The player can train this non-mounted [units](#units):
+This is the building you have to defend to win the game, if this building is destroyed you will lose the game.
 
-|   Unit  | Training Cost|
-|:-------:|:------------:|
-| [Champion](#champion)| 60f 20g|
-| [Halberdier](#halberdier)| 35f 25w|
-| [Arbalest](#arbalest)| 25w 45g|
-| [Elite Skirmisher](#elite-skirmisher)| 25f 35w|
+It is also used to train allied units by clicking in the townhall and then to the icon of the correspondant unit.
 
-#### Stable
-
-Used to train mounted units.
-
-The player can train this mounted [units](#units):
+The player can train this [units](#units):
 
 |   Unit  | Training Cost|
 |:-------:|:------------:|
-| [Hussar](#hussar)|  80f|
-| [Paladin](#paladin)| 60f 75g|
-| [Heavy Camel](#heavy-camel)| 55f 60g|
-| [Heavy Cavalry Archer](#heavy-cavalry-archer)| 40w 60g|
+| [Champion](#champion)| 100 food|
+| [Arbalest](#arbalest)| 125 food |
+| [Heavy Cavalry Archer](#heavy-cavalry-archer)| 175 food|
+| [Paladin](#paladin)| 200 food |
 
-#### How to upgrade a building
+#### How to upgrade a tower
 
-
+If you select a tower, you will have colored icons with the upgrades you can do to it. If you click the icon, the tower will instantly be upgraded.
 
 [Return to Index](#index)
 
