@@ -389,46 +389,46 @@ The game will start once the player clicked the following button or it has passe
 Once a wave is cleared you have 30 seconds until the next one appears, however, if you want to get a good score, you can make the next wave appear inmediatly by clicking the button.
 
 ### Wave 1:
-80 [Militias](#militia)
+- 80 [Militias](#militia)
 
 ### Wave 2:
-120 [Man at Arms](#man-at-arms)
+- 120 [Man at Arms](#man-at-arms)
 
 ### Wave 3:
-160 [Long Sword Mans](#long-swordman)
-80 [Archers](#archer)
+- 160 [Long Sword Mans](#long-swordman)
+- 80 [Archers](#archer)
 
 ### Wave 4:
-240 [Two Handed Sword Mans](#two-handed-swordman)
-60 [Cavalry Archers](#cavalry-archer)
+- 240 [Two Handed Sword Mans](#two-handed-swordman)
+- 60 [Cavalry Archers](#cavalry-archer)
 
 ### Wave 5:
-280 [Champions](#champion)
-40 [Mangonels](#mangonel)
+- 280 [Champions](#champion)
+- 40 [Mangonels](#mangonel)
 
 ### Wave 6:
-320 [Champions](#champion)
-60 [Heavy Cavalry Archers](#heavy-cavalry-archer)
+- 320 [Champions](#champion)
+- 60 [Heavy Cavalry Archers](#heavy-cavalry-archer)
 
 ### Wave 7:
-48 [Paladins](#paladin)
-60 [Knights](#knight)
-160 [Two Handed Sword Mans](#two-handed-swordman)
-80 [Cavalry Archers](#cavalry-archer)
+- 48 [Paladins](#paladin)
+- 60 [Knights](#knight)
+- 160 [Two Handed Sword Mans](#two-handed-swordman)
+- 80 [Cavalry Archers](#cavalry-archer)
 
 ### Wave 8:
-64 [Heavy Cavalry Archers](#heavy-cavalry-archer)
-60 [Knights](#knight)
-100 [Cavalry Archers](#cavalry-archer)
-80 [Champions](#champion)
-56 [Mangonels](#mangonel)
+- 64 [Heavy Cavalry Archers](#heavy-cavalry-archer)
+- 60 [Knights](#knight)
+- 100 [Cavalry Archers](#cavalry-archer)
+- 80 [Champions](#champion)
+- 56 [Mangonels](#mangonel)
 
 ### Wave 9:
-64 [Mangonels](#mangonel)
-60 [Cavalry Archers](#cavalry-archer)
-100 [Siege Rams](#siege-ram)
-80 [Heavy Cavalry Archers](#heavy-cavalry-archer)
-64 [Mangonels](#mangonel)
+- 64 [Mangonels](#mangonel)
+- 60 [Cavalry Archers](#cavalry-archer)
+- 100 [Siege Rams](#siege-ram)
+- 80 [Heavy Cavalry Archers](#heavy-cavalry-archer)
+- 64 [Mangonels](#mangonel)
 
 [Return to Index](#index)
 
