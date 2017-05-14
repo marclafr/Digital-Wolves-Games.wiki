@@ -433,17 +433,21 @@ Once a wave is cleared you have 30 seconds until the next one appears, however, 
 [Return to Index](#index)
 
 ## Controls
+
  The game controles are based in a mouse and keyboard. While the keyboard can be used for  “hot-keys” the mouse is used for most of the game’s control:
 - left click: select units or buildings and interact with ui (mainlly click buttons)
 - left click and drag: grup selection of units and multi wall consturction.
 - right click: is used to move selected units, chose targets and to change spawn destination of buildings that produce units.
 
-- Alternate through towers (Q)
-- Training Camp (W)  
-- University (E)  
-- Mill (A)  
-- Lumber Camp (S)  
-- Mining Camp (D)  
+- Build Basic Tower (1)  
+- Build Basic Bombard Tower (2)  
+- Build Wood Wall (3)  
+- Center Camera to Townhall (SPACE)  
+- University (U)  
+- Move camera up (W)
+- Move camera left (A)  
+- Move camera down (S)  
+- Move camera right (D)  
 
 [Return to Index](#index)
 
