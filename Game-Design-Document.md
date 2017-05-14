@@ -473,9 +473,10 @@ In order to make the player play more than once and make them feel that they are
 
 - Survive with 25% or more Hp on townhall.
 - Get X points or less.
+
 **WOOD**
 
--Get X points or less
+- Get X points or less
 
 ### Achievement
 
