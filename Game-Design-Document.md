@@ -395,11 +395,11 @@ Once a wave is cleared you have 30 seconds until the next one appears, however, 
 120 [Man at Arms](#man-at-arms)
 
 ### Wave 3:
-160 [Long Sword Mans](#longswordman)
+160 [Long Sword Mans](#long-swordman)
 80 [Archers](#archer)
 
 ### Wave 4:
-240 [Two Handed Sword Mans](#twohanded-swordman)
+240 [Two Handed Sword Mans](#two-handed-swordman)
 60 [Cavalry Archers](#cavalry-archer)
 
 ### Wave 5:
@@ -413,7 +413,7 @@ Once a wave is cleared you have 30 seconds until the next one appears, however, 
 ### Wave 7:
 48 [Paladins](#paladin)
 60 [Knights](#knight)
-160 [Two Handed Sword Mans](#twohanded-swordman)
+160 [Two Handed Sword Mans](#two-handed-swordman)
 80 [Cavalry Archers](#cavalry-archer)
 
 ### Wave 8:
@@ -426,7 +426,7 @@ Once a wave is cleared you have 30 seconds until the next one appears, however, 
 ### Wave 9:
 64 [Mangonels](#mangonel)
 60 [Cavalry Archers](#cavalry-archer)
-100 [Mangonels](#mangonel)
+100 [Siege Rams](#siege-ram)
 80 [Heavy Cavalry Archers](#heavy-cavalry-archer)
 64 [Mangonels](#mangonel)
 
