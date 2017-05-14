@@ -14,7 +14,7 @@
  1.   [Minimap](#minimap)
 6. [Tutorial](#tutorial)
 7. [Activity Loops Flow Chart](#activity-loops-flow-chart)
-8. [Gameplay phases](#gameplay-phases)
+8. [Waves](#waves)
 9. [Controls](#controls)
 10. [Trophies](#trophies)
 
@@ -380,19 +380,55 @@ In this tutorial you will recieve instructions to understand all the controls th
 
 [Return to Index](#index)
 
-## Gameplay phases
+## Waves
 
-Waves: 
-The game will start once the player clicked the following button, after this, the player will start collecting resources and the first wave will appear.
+The game will start once the player clicked the following button or it has passed 30 seconds, after this, the player will start collecting resources and the first wave will appear.
 
 ![Start Button Img](https://s18.postimg.org/rmy1ufj61/Battle_Button.png)
 
-Once a wave is cleared you have 25 seconds until the next one appears, however, if you want to get a good score, you can make the next wave appear inmediatly by clicking the button. There is no limit in the number of waves you can face at the same time, so be careful!
+Once a wave is cleared you have 30 seconds until the next one appears, however, if you want to get a good score, you can make the next wave appear inmediatly by clicking the button.
 
-Each wave, the enemy have a number of resources, the number of units and the kind of unit that appears is random, but every new wave the enemy has more resources.
+### Wave 1:
+80 [Militias](#militia)
 
-From wave 1 to 10: Enemy resources by wave = 10 + 3 * Wave_Number.
-After wave 10: Enemy resources by wave = 10 + 5 * Wave_Number. (and new enemies unlocked, siege and elephants).
+### Wave 2:
+120 [Man at Arms](#man-at-arms)
+
+### Wave 3:
+160 [Long Sword Mans](#longswordman)
+80 [Archers](#archer)
+
+### Wave 4:
+240 [Two Handed Sword Mans](#twohanded-swordman)
+60 [Cavalry Archers](#cavalry-archer)
+
+### Wave 5:
+280 [Champions](#champion)
+40 [Mangonels](#mangonel)
+
+### Wave 6:
+320 [Champions](#champion)
+60 [Heavy Cavalry Archers](#heavy-cavalry-archer)
+
+### Wave 7:
+48 [Paladins](#paladin)
+60 [Knights](#knight)
+160 [Two Handed Sword Mans](#twohanded-swordman)
+80 [Cavalry Archers](#cavalry-archer)
+
+### Wave 8:
+64 [Heavy Cavalry Archers](#heavy-cavalry-archer)
+60 [Knights](#knight)
+100 [Cavalry Archers](#cavalry-archer)
+80 [Champions](#champion)
+56 [Mangonels](#mangonel)
+
+### Wave 9:
+64 [Mangonels](#mangonel)
+60 [Cavalry Archers](#cavalry-archer)
+100 [Mangonels](#mangonel)
+80 [Heavy Cavalry Archers](#heavy-cavalry-archer)
+64 [Mangonels](#mangonel)
 
 [Return to Index](#index)
 
