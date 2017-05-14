@@ -454,13 +454,45 @@ Once a wave is cleared you have 30 seconds until the next one appears, however, 
 ## Trophies
 
 In order to make the player play more than once and make them feel that they are getting better and better in the game we will add some trophies to collect:
+**SUPREME**
+
+- Gate untouched.
+- Get X points or more.
+
+**GOLD**
+
+- Survive with 75% or more HP on townhall.
+- Get X points or less.
+
+**PLAT/SILVER**
+
+- Survive with 50% or more Hp on townhall.
+- Get X points or less.
+
+**BRONZE**
+
+- Survive with 25% or more Hp on townhall.
+- Get X points or less.
+**WOOD**
+
+-Get X points or less
+
+### Achievement
 
 - Win the game once.
-- Gate untouched.
-- Completed wave 30.
-- Completed wave 50.
+- Survive without any damage on townhall.(Gate untouched)
+- Survive 15 rounds without not damage to townhall.
+- Survive 10 rounds without damage to townhall.
+- Win the game without not damage to towers.
+- Completed wave 5.
+- Completed wave 10.
 - Complete all the investigations in one game.
 - Win the game without completing any investigation.
 - Get 50.000 gold in one game.
+- Win only using bombard towers.
+- Get more than 50 resouces per second.
+- Create 100 units or more in one game.
+- Kill 35 units in 5 seconds.
+- Win 3 times in a row.
 
 [Return to Index](#index)
