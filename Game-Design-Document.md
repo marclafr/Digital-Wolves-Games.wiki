@@ -490,6 +490,8 @@ In order to make the player play more than once and make them feel that they are
 - Win the game without completing any investigation.
 - Get 50.000 gold in one game.
 - Win only using bombard towers.
+- Win with 1% or less HP on townhall.
+- Win only using bombard towers.
 - Get more than 50 resouces per second.
 - Create 100 units or more in one game.
 - Kill 35 units in 5 seconds.
