@@ -6,22 +6,6 @@ Age Of Empires 2: Defenders is a game for the Project 2 subject on the Design an
 
 ![Age Of Empires II: Defenders](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/Portada_2.png)
 
-## Team members
-
-Digital Wolves Games is a team that consists of 7 members full of very different personalities with unique features, and we are ready to face this challenge in the best possible way.
-
-Each member will speciallisize in a branch during the development of the game:
-
-
-| Role         | Name | Github          |
-| :-------------:|:-------------:|:-----:|
-| Team Leader   |Marc Latorre| https://github.com/marclafr |
-| Code     | Dani Lopez|https://github.com/Danny0ner |
-| Design |José Rodriguez| https://github.com/joserm45 |
-|Art/Audio|Pau Serra| https://github.com/pau5erra|
-|UI | Julià Mauri| https://github.com/juliamauri|
-|Management|Martí Majó| https://github.com/martimyc|
-|QA | Marc Samper|https://github.com/marcsamper|
 
 ## Index
 
@@ -34,3 +18,30 @@ Each member will speciallisize in a branch during the development of the game:
 version list, changelist and build delivery method. 
 7. [QA Plan](https://github.com/marclafr/Digital-Wolves-Games/wiki/QA-Plan): How stabilization will happen.
 8. [Production Plan](https://github.com/marclafr/Digital-Wolves-Games/wiki/Production-Plan): General calendar of work (sprints and milestones), risk and contingency list, record of the meetings and log of average estimation deviation.
+
+
+## Team members
+
+Digital Wolves Games is a team that consists of 7 members full of very different personalities with unique features, and we are ready to face this challenge in the best possible way.
+
+Each member will speciallisize in a branch during the development of the game:
+
+
+| Role         | Name | Github          |       Contribution     |
+| :-------------:|:-------------:|:-----:|:----------------:|
+| Team Leader   |Marc Latorre| https://github.com/marclafr |   https://github.com/      |
+| Code     | Dani Lopez|https://github.com/Danny0ner |     https://github.com/        |
+| Design |José Rodriguez| https://github.com/joserm45 |    https://github.com/         |
+|Art/Audio|Pau Serra| https://github.com/pau5erra|          https://github.com/        |
+|UI | Julià Mauri| https://github.com/juliamauri|            https://github.com/       |
+|Management|Martí Majó| https://github.com/martimyc|        https://github.com/        |
+|QA | Marc Samper|https://github.com/marcsamper|           https://github.com/   |
+
+
+## Social Networks
+
+Facebook: https://www.facebook.com/Digital-Wolves-Games-233798633695568/?hc_ref=SEARCH&fref=nf
+
+Twitter: https://twitter.com/DigitalWolvesG
+
+GitHub(Release): https://github.com/marclafr/Digital-Wolves-Games/releases
