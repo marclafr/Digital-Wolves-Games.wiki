@@ -74,10 +74,10 @@ On the other hand, the Bombard Towers and its upgrades are more expensive and ta
 
 |    Name    |  HP  | Attack | Rate Of Fire|Range|Cost to Build(*) | Build Time |Image|
 |:----------:|:----:|:------:|:-----------:|:---:|:------------:|:----------:|:----:|
-| Tower      | 1000 |   12   |      1      |  8  |   50w 125s   |  7 seconds | ![Tower Image](https://i.gyazo.com/fbab6011c16426b779f71b4051a2b263.png)   |
-| Fire Tower | 1500 |   20   |      1      |  8  |   100g 100s  |      -     | ![Fire Tower Image](https://s9.postimg.org/kvb7re9gf/Tower_Fire.png)   |
-| Ice Tower  | 1500 |15 (+10% speed reduction)|1|8|   100g 150s  |      -     | ![Ice Tower Image](https://s9.postimg.org/c1kbaamhr/Tower_Ice.png)   |
-| Air Tower  | 1250 |   12   |      0.5    |  10  |   150g 100s  |      -     | ![Air Tower Image](https://s28.postimg.org/b4aoa45st/Tower_Air.png)  |
+| Tower      | 250 |   16  |      0.95      |  8  |   50w 125s   |  7 seconds | ![Tower Image](https://i.gyazo.com/fbab6011c16426b779f71b4051a2b263.png)   |
+| Fire Tower | 350 |   20   |      1      |  8  |   100g 100s  |      -     | ![Fire Tower Image](https://s9.postimg.org/kvb7re9gf/Tower_Fire.png)   |
+| Ice Tower  | 300 |15 (+10% speed reduction)|1|8|   100g 150s  |      -     | ![Ice Tower Image](https://s9.postimg.org/c1kbaamhr/Tower_Ice.png)   |
+| Air Tower  | 300 |   12   |      0.5    |  10  |   150g 100s  |      -     | ![Air Tower Image](https://s28.postimg.org/b4aoa45st/Tower_Air.png)  |
 |Bombard Tower|1000|20 (+5 splash)|   2   |  7  | 50w 50g 150s | 12 seconds | ![Bombard Image](https://s9.postimg.org/qgxmvga5b/Bombard.png)    |
 |Fire Bombard Tower|1500|23 (+7 splash)|   2   |  7  |   150g 125s  |      -     | ![Fire Bombard Image](https://s9.postimg.org/svpifvqe7/Bombard_Fire.png)   |
 |Ice Bombard Tower|1500|20 (+5dmg and +5% speed reduction splash)|2|7|150g 175s|      -     | ![Ice Bombard Image](https://s9.postimg.org/5irgxdaan/Bombard_Ice.png)  |
@@ -95,8 +95,8 @@ You can build the Wood Wall and upgrade to the Hard Stone Wall.
 
 |    Name    |  HP  |Cost to Build | Build Time |Image|
 |:----------:|:----:|:------------:|:----------:|:----:|
-| Wood Wall  |  400 |       5w     | 12 seconds | ![Wood Wall Image](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/GDD/Wall1.PNG) |
-|Hard Stone Wall|  1300 |   8s     | 20 seconds | ![Hard Stone Wall Image](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/GDD/Wall3.PNG) |
+| Wood Wall  |  200 |       45 stone     | instant | ![Wood Wall Image](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/GDD/Wall1.PNG) |
+|Hard Stone Wall|  500 |   85 stone    | instant | ![Hard Stone Wall Image](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/GDD/Wall3.PNG) |
 
 #### University
 
@@ -137,49 +137,49 @@ Infantry units are unranged foot soldiers, who in general have comparatively low
 
 |Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
 |:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
-| 40 | 4 | 1 | 0.9| 2 | 1 |1|
+| 43 | 6 | 1 | 1.35| 80 | 1 |1|
 
 ##### Man at Arms:
 ![Man at Arms Img]( https://s21.postimg.org/l6b46fo0n/Man_At_Arms_Icon.jpg)
 
 |Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
 |:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
-| 45 | 6 | 1 | 0.9| 2 | 1 |1|
+| 58 | 7 | 4 | 1.27| 120 | 1 |1|
 
 ##### Long Swordman:
 ![Long Swordman Img]( https://s21.postimg.org/4u12gp9p3/Longswords_Man_Icon.jpg)
 
 |Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
 |:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
-| 60 | 9 | 1 | 0.9| 2 | 1 |2|
+| 118 | 11 | 5 | 1.28| 95 | 1 |2|
 
 ##### Two-Handed Swordman:
 ![Two-Handed Swordman Img]( https://s21.postimg.org/6i07vcnkn/2_Handedswordsman_Icon.jpg)
 
 |Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
 |:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
-| 60 | 12 | 1 | 0.9| 2 | 1 |2|
+| 95 | 13 | 7 | 1.30| 100 | 1 |2|
 
 ##### Champion:
 ![Champion Img]( https://s21.postimg.org/q14t4pmc7/Champion_Icon.jpg)
 
 |Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
 |:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
-| 70 | 13 | 2 | 0.9| 2 | 1 |3|
+| 152 | 14 | 8 |1.30| 100 | 1 |3|
 
 ##### Spearman:
 ![Spearman Img]( https://s21.postimg.org/z3xvphbh3/Spearman_Icon.jpg)
 
 |Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
 |:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
-| 45 | 3 | 0 | 0.96| 3 | 1 |1|
+| 55 | 6 | 1 | 1.29| 95 | 1 |1|
 
 ##### Pikeman:
 ![Pikeman Img]( https://s21.postimg.org/bobd6e2c7/Pikeman_Icon.jpg)
 
 |Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
 |:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
-| 55 | 4 | 1 | 0.96| 3 | 1 |1|
+| 65 | 5 | 1 | 1.29| 95 | 1 |1|
 
 
 ***
@@ -192,21 +192,21 @@ Generally speaking, cavalry units are mounted units with high speed, attack, HP,
 
 |Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
 |:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
-| 100 | 11 | 2 | 1.35| 1.83 | 1 |3|
+| 137 | 12 | 5 | 1.60| 105 | 1 |3|
 
 ##### Cavalier:
 ![ Cavalier Img]( https://s2.postimg.org/5t6dw4btl/Cavalier_Icon.jpg)
 
 |Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
 |:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
-| 120 | 12 | 3 | 1.35| 1.83 | 1 |3|
+| 125 | 13 | 3 | 1.55| 100 | 1 |3|
 
 ##### Paladin:
 ![ Paladin Img]( https://s2.postimg.org/hd6maevh5/Paladin_Icon.jpg)
 
 |Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
 |:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
-| 160 | 14 | 4 | 1.35| 1.93 | 1 |4|
+| 167 | 16 | 6 | 1.58| 110 | 1 |4|
 
 
 ***
@@ -219,28 +219,28 @@ While being being comparatively frail, all archer units possess a ranged attack,
 
 |Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
 |:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
-| 30 | 5 | 0 | 0.96| 2 | 4 |1|
+| 41 | 6 | 1 | 1.29|95 | 3 |1|
 
 ##### Arbalest:
 ![ Arbalest Img]( https://s24.postimg.org/e5gbslvo5/Arbalest_Icon.jpg)
 
 |Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
 |:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
-| 40 | 7 | 1 | 0.96| 2 | 5 |2|
+| 50 | 7 | 1 | 1.29| 80 | 2 |2|
 
 ##### Cavalry Archer:
 ![ Cavalry Archer Img]( https://s24.postimg.org/bqt1lx4t1/Cavalry_Archer_Icon.jpg)
 
 |Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
 |:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
-| 50 | 6 | 1 | 1.4| 2 | 4 |2|
+| 65 | 6 | 2 | 1.55| 85 | 3 |2|
 
 ##### Heavy Cavalry Archer:
 ![ Heavy Cavalry Archer Img]( https://s24.postimg.org/mvi0772j9/Heavy_Cav_Archer_Icon.jpg)
 
 |Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
 |:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
-| 60 | 8 | 2 | 1.4| 2 | 4 |2|
+| 81 | 8 | 4 | 1.55| 120 | 3 |2|
 
 ***
 
@@ -260,7 +260,7 @@ This unit has increased armor against arrows: +195.
 
 |Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
 |:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
-| 270| 4 | -5 | 0.6| 5 | 1 |7|
+| 600| 100 | 4 | 0.7| 210 | 1 |7|
 
 ##### Mangonel:
 ![ Mangonel Img]( https://s13.postimg.org/rg642qh6v/Mangonel_Icon.jpg)
@@ -274,7 +274,7 @@ This unit has a minimum range of 3. I he is too close he can't attack.
 
 |Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
 |:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
-| 50| 100 | 0 | 0.6| 6 | 7 |5|
+| 360| 75 | -3 | 0.7| 300 | 4 |5|
 
 [Return to Index](#index)
 
@@ -313,9 +313,9 @@ One to upgrade their attack, and another one to upgrade their defense.
 |Defense Infantry++|     300g     | All Infantry units armor +4   |25s |
 | Attack Archers++ |     300g     | All Archers units attack +5   |30s |
 |Defense Archers++ |     300g     | All Archers units armor +3   |25s |
-|Fire Towers|     250g     | Allows to upgrade Towers to Fire Towers   |10s |
-|Ice Towers|     300g     | Allows to upgrade Towers to Ice Towers   |10s |
-|Air Towers |     200g     | Allows to upgrade Towers to Air Towers  |10s |
+|Fire Towers|     450g     | Allows to upgrade Towers to Fire Towers   |10s |
+|Ice Towers|     320g     | Allows to upgrade Towers to Ice Towers   |10s |
+|Air Towers |     400g     | Allows to upgrade Towers to Air Towers  |10s |
 
 
 [Return to Index](#index)
