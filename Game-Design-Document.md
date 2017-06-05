@@ -74,7 +74,7 @@ On the other hand, the Bombard Towers and its upgrades are more expensive and ta
 
 |    Name    |  HP  | Attack | Rate Of Fire|Range|Cost to Build(*) | Build Time |Image|
 |:----------:|:----:|:------:|:-----------:|:---:|:------------:|:----------:|:----:|
-| Tower      | 1000 |   12   |      1      |  8  |   50w 125s   |  7 seconds | ![Tower Image](https://s9.postimg.org/e7j7ijfbz/Tower.png)   |
+| Tower      | 1000 |   12   |      1      |  8  |   50w 125s   |  7 seconds | ![Tower Image](https://i.gyazo.com/fbab6011c16426b779f71b4051a2b263.png)   |
 | Fire Tower | 1500 |   20   |      1      |  8  |   100g 100s  |      -     | ![Fire Tower Image](https://s9.postimg.org/kvb7re9gf/Tower_Fire.png)   |
 | Ice Tower  | 1500 |15 (+10% speed reduction)|1|8|   100g 150s  |      -     | ![Ice Tower Image](https://s9.postimg.org/c1kbaamhr/Tower_Ice.png)   |
 | Air Tower  | 1250 |   12   |      0.5    |  10  |   150g 100s  |      -     | ![Air Tower Image](https://s28.postimg.org/b4aoa45st/Tower_Air.png)  |
