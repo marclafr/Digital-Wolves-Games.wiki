@@ -74,14 +74,14 @@ On the other hand, the Bombard Towers and its upgrades are more expensive and ta
 
 |    Name    |  HP  | Attack | Rate Of Fire|Range|Cost to Build(*) | Build Time |Image|
 |:----------:|:----:|:------:|:-----------:|:---:|:------------:|:----------:|:----:|
-| Tower      | 250 |   16  |      0.95      |  8  |   50w 125s   |  7 seconds | ![Tower Image](https://i.gyazo.com/fbab6011c16426b779f71b4051a2b263.png)   |
-| Fire Tower | 350 |   20   |      1      |  8  |   100g 100s  |      -     | ![Fire Tower Image](https://s9.postimg.org/kvb7re9gf/Tower_Fire.png)   |
-| Ice Tower  | 300 |15 (+10% speed reduction)|1|8|   100g 150s  |      -     | ![Ice Tower Image](https://s9.postimg.org/c1kbaamhr/Tower_Ice.png)   |
-| Air Tower  | 300 |   12   |      0.5    |  10  |   150g 100s  |      -     | ![Air Tower Image](https://s28.postimg.org/b4aoa45st/Tower_Air.png)  |
-|Bombard Tower|1000|20 (+5 splash)|   2   |  7  | 50w 50g 150s | 12 seconds | ![Bombard Image](https://s9.postimg.org/qgxmvga5b/Bombard.png)    |
-|Fire Bombard Tower|1500|23 (+7 splash)|   2   |  7  |   150g 125s  |      -     | ![Fire Bombard Image](https://s9.postimg.org/svpifvqe7/Bombard_Fire.png)   |
-|Ice Bombard Tower|1500|20 (+5dmg and +5% speed reduction splash)|2|7|150g 175s|      -     | ![Ice Bombard Image](https://s9.postimg.org/5irgxdaan/Bombard_Ice.png)  |
-|Air Bombard Tower|1250|20 (+5 splash)|   1   |  9  |   200g 125s  |      -     | ![Air Bombard Image](https://s9.postimg.org/h5bkyhxlr/Bombard_Air.png)  |
+| Tower      | 150 |   12  |      0.60      |  310  |   115w 50s   |  7 seconds | ![Tower Image](https://i.gyazo.com/fbab6011c16426b779f71b4051a2b263.png)   |
+| Fire Tower | 190 |   25   |      0.85     |  250  |   50g 55w 40s  |      -     | ![Fire Tower Image](https://s9.postimg.org/kvb7re9gf/Tower_Fire.png)   |
+| Ice Tower  | 175 |17 (+10% speed reduction)|0.88|300|   35g 25w 30s  |      -     | ![Ice Tower Image](https://s9.postimg.org/c1kbaamhr/Tower_Ice.png)   |
+| Air Tower  | 165 |   8   |      0.30    |  350  |   40g 25w 30s |      -     | ![Air Tower Image](https://s28.postimg.org/b4aoa45st/Tower_Air.png)  |
+|Bombard Tower|175|26 (+35 splash)|   1.95   |  310  | 135w 80s | 12 seconds | ![Bombard Image](https://s9.postimg.org/qgxmvga5b/Bombard.png)    |
+|Fire Bombard Tower|225|33 (+35 splash)|   1.95   |  290  |   50g 55w 40s  |      -     | ![Fire Bombard Image](https://s9.postimg.org/svpifvqe7/Bombard_Fire.png)   |
+|Ice Bombard Tower|195|28 (+35dmg and +5% speed reduction splash)|1.90|290| 35g 25w 30s|      -     | ![Ice Bombard Image](https://s9.postimg.org/5irgxdaan/Bombard_Ice.png)  |
+|Air Bombard Tower|175|21 (+35 splash)|   1.45   |  325  |40g 25w 30s|      -     | ![Air Bombard Image](https://s9.postimg.org/h5bkyhxlr/Bombard_Air.png)  |
 
 (*)f = food. w = wood. g = gold. s = stone.
 
@@ -95,7 +95,7 @@ You can build the Wood Wall and upgrade to the Hard Stone Wall.
 
 |    Name    |  HP  |Cost to Build | Build Time |Image|
 |:----------:|:----:|:------------:|:----------:|:----:|
-| Wood Wall  |  200 |       45 stone     | instant | ![Wood Wall Image](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/GDD/Wall1.PNG) |
+| Wood Wall  |  200 |       60 stone     | instant | ![Wood Wall Image](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/GDD/Wall1.PNG) |
 |Hard Stone Wall|  500 |   85 stone    | instant | ![Hard Stone Wall Image](https://github.com/marclafr/Digital-Wolves-Games/blob/master/Wiki/GDD/Wall3.PNG) |
 
 #### University
@@ -137,7 +137,7 @@ Infantry units are unranged foot soldiers, who in general have comparatively low
 
 |Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
 |:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
-| 43 | 6 | 1 | 1.35| 80 | 1 |1|
+| 43 | 6 | 2 | 1.35| 80 | 1 |1|
 
 ##### Man at Arms:
 ![Man at Arms Img]( https://s21.postimg.org/l6b46fo0n/Man_At_Arms_Icon.jpg)
@@ -260,7 +260,7 @@ This unit has increased armor against arrows: +195.
 
 |Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
 |:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
-| 600| 100 | 4 | 0.7| 210 | 1 |7|
+| 600| 110 | 4 | 0.7| 210 | 1 |7|
 
 ##### Mangonel:
 ![ Mangonel Img]( https://s13.postimg.org/rg642qh6v/Mangonel_Icon.jpg)
@@ -274,7 +274,7 @@ This unit has a minimum range of 3. I he is too close he can't attack.
 
 |Hit Points | Attack | Armor | Speed| Rate Of Fire|Range|Cost for IA|
 |:---------:|:------:|:-----:|:----:|:-----------:|:---:|:---------:|
-| 360| 75 | -3 | 0.7| 300 | 4 |5|
+| 500| 75 | -3 | 0.7| 300 | 4 |5|
 
 [Return to Index](#index)
 
@@ -389,47 +389,71 @@ The game will start once the player clicked the following button or it has passe
 Once a wave is cleared you have 30 seconds until the next one appears, however, if you want to get a good score, you can make the next wave appear inmediatly by clicking the button.
 
 ### Wave 1:
-- 80 [Militias](#militia)
+- 20 [Militias](#militia)
 
 ### Wave 2:
-- 120 [Man at Arms](#man-at-arms)
+- 40 [Man at Arms](#man-at-arms)
 
 ### Wave 3:
-- 160 [Long Sword Mans](#long-swordman)
-- 80 [Archers](#archer)
-
+- 64 [Long Sword Mans](#long-swordman)
+- 4 [Archers](#archer)
+- 2 [Siegeram](siege-ram)
 ### Wave 4:
-- 240 [Two Handed Sword Mans](#two-handed-swordman)
-- 60 [Cavalry Archers](#cavalry-archer)
+- 80 [Two Handed Sword Mans](#two-handed-swordman)
+- 12 [Cavalry Archers](#cavalry-archer)
 
 ### Wave 5:
-- 280 [Champions](#champion)
-- 40 [Mangonels](#mangonel)
+- 88 [Champions](#champion)
+- 6 [Siegeram](siege-ram)
+- 6 [Mangonels](#mangonel)
 
 ### Wave 6:
-- 320 [Champions](#champion)
-- 60 [Heavy Cavalry Archers](#heavy-cavalry-archer)
+- 20 [Paladins](#paladin)
+- 6 [Siegeram](siege-ram)
+- 4 [Mangonels](#mangonel)
+- 24 [Knights](#knight)
+- 48 [Two Handed Sword Mans](#two-handed-swordman)
+- 8 [Cavalry Archers](#cavalry-archer)
 
 ### Wave 7:
+- 48 [Champions](#champion)
+- 12 [Heavy Cavalry Archers](#heavy-cavalry-archer)
 - 48 [Paladins](#paladin)
-- 60 [Knights](#knight)
-- 160 [Two Handed Sword Mans](#two-handed-swordman)
-- 80 [Cavalry Archers](#cavalry-archer)
 
 ### Wave 8:
-- 64 [Heavy Cavalry Archers](#heavy-cavalry-archer)
-- 60 [Knights](#knight)
-- 100 [Cavalry Archers](#cavalry-archer)
-- 80 [Champions](#champion)
-- 56 [Mangonels](#mangonel)
+- 8 [Heavy Cavalry Archers](#heavy-cavalry-archer)
+- 48 [Knights](#knight)
+- 8 [Cavalry Archers](#cavalry-archer)
+- 24 [Champions](#champion)
+- 12 [Mangonels](#mangonel)
+- 12 [Siegeram](siege-ram)
 
 ### Wave 9:
-- 64 [Mangonels](#mangonel)
-- 60 [Cavalry Archers](#cavalry-archer)
-- 100 [Siege Rams](#siege-ram)
-- 80 [Heavy Cavalry Archers](#heavy-cavalry-archer)
-- 64 [Mangonels](#mangonel)
+- 42 [Mangonels](#mangonel)
+- 24 [Siegeram](siege-ram)
+- 40 [Cavalry Archers](#cavalry-archer)
+- 8 [Heavy Cavalry Archers](#heavy-cavalry-archer)
 
+### Wave 10:
+- 30 [Paladins](#paladin)
+- 6 [Mangonels](#mangonel)
+- 60 [Champions](#champion)
+- 30 [Knights](#knight)
+- 8 [Siegeram](siege-ram)
+
+### Wave 11:
+- 30 [Paladins](#paladin)
+- 9 [Mangonels](#mangonel)
+- 60 [Champions](#champion)
+- 30 [Knights](#knight)
+- 9 [Siegeram](siege-ram)
+
+### Wave 12:
+- 30 [Paladins](#paladin)
+- 10 [Mangonels](#mangonel)
+- 60 [Champions](#champion)
+- 30 [Knights](#knight)
+- 10 [Siegeram](siege-ram)
 [Return to Index](#index)
 
 ## Controls
